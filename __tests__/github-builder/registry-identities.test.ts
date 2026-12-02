@@ -26,7 +26,8 @@ const gcp = {type: 'gcp-wif', registry: 'us-docker.pkg.dev', workload_identity_p
 const hub = {type: 'dockerhub', username: 'builder', connection_id: 'connection'};
 const azure = {type: 'azure-acr', registry: 'myregistry.azurecr.io', client_id: 'client', tenant_id: 'tenant', subscription_id: 'subscription'};
 const chainguard = {type: 'chainguard', identity: 'organization/identity'};
-const identities = [aws, gcp, hub, azure, chainguard];
+const jfrog = {type: 'jfrog', registry: 'acme-docker.jfrog.io', url: 'https://acme.jfrog.io', oidc_provider_name: 'github'};
+const identities = [aws, gcp, hub, azure, chainguard, jfrog];
 
 describe('RegistryIdentities.parse', () => {
   afterEach(() => {
@@ -60,9 +61,10 @@ describe('RegistryIdentities.parse', () => {
       gcpWif: {registry: gcp.registry, workloadIdentityProvider: gcp.workload_identity_provider, serviceAccount: gcp.service_account, projectId: ''},
       dockerhubOidc: {registry: 'docker.io', username: 'builder', connectionID: 'connection', scope: ''},
       azureAcr: {registry: azure.registry, clientId: azure.client_id, tenantId: azure.tenant_id, subscriptionId: azure.subscription_id},
-      chainguard: {identity: chainguard.identity, apkHost: 'apk.cgr.dev', librariesHost: 'libraries.cgr.dev'}
+      chainguard: {identity: chainguard.identity, apkHost: 'apk.cgr.dev', librariesHost: 'libraries.cgr.dev'},
+      jfrog: {registry: jfrog.registry, url: jfrog.url, oidcProviderName: jfrog.oidc_provider_name, oidcAudience: ''}
     });
-    expect(core.info).toHaveBeenCalledExactlyOnceWith('Validating 5 registry identity entries');
+    expect(core.info).toHaveBeenCalledExactlyOnceWith('Validating 6 registry identity entries');
   });
 
   it('preserves explicit optional fields, trimming whitespace', () => {
@@ -71,13 +73,15 @@ describe('RegistryIdentities.parse', () => {
         {...aws, account_ids: ' 012345678910,023456789012 '},
         {...gcp, project_id: ' project '},
         {...hub, registry: ' index.docker.io '},
-        {...chainguard, apk_host: ' apk.example.com ', libraries_host: ' libraries.example.com '}
+        {...chainguard, apk_host: ' apk.example.com ', libraries_host: ' libraries.example.com '},
+        {...jfrog, oidc_audience: ' https://github.com/docker '}
       ])
     );
     expect(result.awsEcr?.accountIDs).toBe('012345678910,023456789012');
     expect(result.gcpWif?.projectId).toBe('project');
     expect(result.dockerhubOidc?.registry).toBe('index.docker.io');
     expect(result.chainguard).toEqual({identity: chainguard.identity, apkHost: 'apk.example.com', librariesHost: 'libraries.example.com'});
+    expect(result.jfrog?.oidcAudience).toBe('https://github.com/docker');
   });
 
   it.each(identities)('rejects duplicate provider $type', identity => {
@@ -122,7 +126,7 @@ describe('RegistryIdentities.parse', () => {
     );
   });
 
-  it.each([aws, azure, chainguard])('rejects a token lifetime for $type', identity => {
+  it.each([aws, azure, chainguard, jfrog])('rejects a token lifetime for $type', identity => {
     expect(() => RegistryIdentities.parse(JSON.stringify({...identity, expires_in: 3600}))).toThrow(`registry-identities[0].expires_in is not supported for ${identity.type}`);
   });
 
@@ -140,6 +144,9 @@ describe('RegistryIdentities.parse', () => {
     [azure, 'tenant_id'],
     [azure, 'subscription_id'],
     [chainguard, 'identity'],
+    [jfrog, 'registry'],
+    [jfrog, 'url'],
+    [jfrog, 'oidc_provider_name'],
     [hub, 'type']
   ] as Array<[Record<string, unknown>, string]>)('rejects missing or invalid required fields in %j: %s', (identity, key) => {
     const missing = {...identity};
@@ -156,7 +163,8 @@ describe('RegistryIdentities.parse', () => {
     [hub, 'registry'],
     [hub, 'scope'],
     [chainguard, 'apk_host'],
-    [chainguard, 'libraries_host']
+    [chainguard, 'libraries_host'],
+    [jfrog, 'oidc_audience']
   ] as Array<[Record<string, unknown>, string]>)('rejects invalid optional fields in %j: %s', (identity, key) => {
     for (const value of ['', '  ', null, false, 123, [], {}]) {
       expect(() => RegistryIdentities.parse(JSON.stringify({...identity, [key]: value}))).toThrow(`registry-identities[0].${key} must be a non-empty string`);
