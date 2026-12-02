@@ -49,6 +49,12 @@ export interface RegistryIdentityConfig {
     apkHost: string;
     librariesHost: string;
   };
+  jfrog?: {
+    registry: string;
+    url: string;
+    oidcProviderName: string;
+    oidcAudience: string;
+  };
 }
 
 // Parses github-builder keyless registry identity configuration
@@ -172,6 +178,18 @@ export class RegistryIdentities {
             identity: requireString('identity'),
             apkHost: optionalString('apk_host', 'apk.cgr.dev'),
             librariesHost: optionalString('libraries_host', 'libraries.cgr.dev')
+          };
+          break;
+        case 'jfrog':
+          validateKeys(['type', 'registry', 'url', 'oidc_provider_name', 'oidc_audience']);
+          if (result.jfrog) {
+            RegistryIdentities.fail('only one jfrog registry identity is supported');
+          }
+          result.jfrog = {
+            registry: requireString('registry'),
+            url: requireString('url'),
+            oidcProviderName: requireString('oidc_provider_name'),
+            oidcAudience: optionalString('oidc_audience', '')
           };
           break;
         default:
