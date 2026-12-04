@@ -461,7 +461,8 @@ describe('hasTarExporter', () => {
     [['type=docker', 'type=tar,dest=/tmp/image.tar'], true],
     [['"type=tar","dest=/tmp/image.tar"'], true],
     [['" type= local" , dest=./release-out'], false],
-    [['.'], false]
+    [['.'], false],
+    [['.', 'type=tar,dest=/tmp/image.tar'], true]
   ])('given %o returns %o', async (exporters: Array<string>, expected: boolean) => {
     expect(Build.hasTarExporter(exporters)).toEqual(expected);
   });
@@ -480,6 +481,8 @@ describe('hasDockerExporter', () => {
     [['type=docker'], true, false],
     [['type=docker'], true, true],
     [['.'], true, true],
+    [['.', 'type=docker'], true, undefined],
+    [['.', 'type=registry,ref=user/app'], false, undefined],
   ])('given %o returns %o', async (exporters: Array<string>, expected: boolean, load: boolean | undefined) => {
     expect(Build.hasDockerExporter(exporters, load)).toEqual(expected);
   });
