@@ -332,6 +332,17 @@ describe('printActionsRuntimeTokenACs', () => {
     process.env.ACTIONS_RUNTIME_TOKEN = 'foo';
     await expect(GitHub.printActionsRuntimeTokenACs()).rejects.toThrow(new Error('Cannot parse GitHub Actions Runtime Token: Invalid token specified: missing part #2'));
   });
+  it('reports when the token has no ac claim', async () => {
+    const payload = Buffer.from(JSON.stringify({})).toString('base64url');
+    process.env.ACTIONS_RUNTIME_TOKEN = `eyJhbGciOiJub25lIn0.${payload}.`;
+    await GitHub.printActionsRuntimeTokenACs();
+    expect(core.info).toHaveBeenCalledExactlyOnceWith('No access controls listed in the runtime token');
+  });
+  it('rejects an empty ac claim', async () => {
+    const payload = Buffer.from(JSON.stringify({ac: ''})).toString('base64url');
+    process.env.ACTIONS_RUNTIME_TOKEN = `eyJhbGciOiJub25lIn0.${payload}.`;
+    await expect(GitHub.printActionsRuntimeTokenACs()).rejects.toThrow('Cannot parse GitHub Actions Runtime Token ACs');
+  });
   it('refs/heads/master', async () => {
     const infoSpy = vi.mocked(core.info);
     process.env.ACTIONS_RUNTIME_TOKEN = fs.readFileSync(path.join(fixturesDir, 'runtimeToken.txt')).toString().trim();
