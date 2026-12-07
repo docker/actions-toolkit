@@ -330,7 +330,10 @@ export class Build {
       if (record.length == 1 && !record[0].startsWith('type=')) {
         // Local if no type is defined
         // https://github.com/docker/buildx/blob/d2bf42f8b4784d83fde17acb3ed84703ddc2156b/build/output.go#L29-L43
-        return name == 'local';
+        if (name == 'local') {
+          return true;
+        }
+        continue;
       }
       for (const [key, value] of record.map(chunk => chunk.split('=').map(item => item.trim()))) {
         if (key == 'type' && value == name) {
