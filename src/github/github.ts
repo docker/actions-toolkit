@@ -168,8 +168,12 @@ export class GitHub {
     if (!jwt) {
       throw new Error(`ACTIONS_RUNTIME_TOKEN not set`);
     }
+    if (jwt.ac === undefined) {
+      core.info('No access controls listed in the runtime token');
+      return;
+    }
     try {
-      <Array<GitHubActionsRuntimeTokenAC>>JSON.parse(`${jwt.ac}`).forEach(ac => {
+      <Array<GitHubActionsRuntimeTokenAC>>JSON.parse(jwt.ac).forEach(ac => {
         let permission: string;
         switch (ac.Permission) {
           case 1:
