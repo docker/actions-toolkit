@@ -15,11 +15,17 @@
 # limitations under the License.
 
 ARG NODE_VERSION=24
+# renovate: datasource=docker depName=dockereng/cli-bin
 ARG DOCKER_VERSION=29.10
+# renovate: datasource=github-releases depName=docker/buildx
 ARG BUILDX_VERSION=0.39.1
+# renovate: datasource=github-releases depName=docker/compose
 ARG COMPOSE_VERSION=5.8.1
+# renovate: datasource=github-releases depName=crazy-max/undock
 ARG UNDOCK_VERSION=0.15.0
+# renovate: datasource=github-releases depName=regclient/regclient
 ARG REGCTL_VERSION=v0.12.0
+# renovate: datasource=github-releases depName=sigstore/cosign
 ARG COSIGN_VERSION=v3.1.6
 
 FROM node:${NODE_VERSION}-alpine AS base

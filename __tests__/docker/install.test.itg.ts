@@ -28,13 +28,18 @@ import {Exec} from '../../src/exec.js';
 const tmpDir = () => fs.mkdtempSync(path.join(process.env.TEMP || os.tmpdir(), 'docker-install-itg-'));
 const installTimeout = (os.platform() === 'darwin' ? 90 : 30) * 60 * 1000;
 
+// renovate: datasource=github-releases depName=crazy-max/undock
+const undockVersion = 'v0.12.0';
+// renovate: datasource=github-releases depName=regclient/regclient
+const regclientVersion = 'v0.8.2';
+
 beforeAll(async () => {
   const undockInstall = new UndockInstall();
-  const undockBinPath = await undockInstall.download('v0.12.0', true);
+  const undockBinPath = await undockInstall.download(undockVersion, true);
   await undockInstall.install(undockBinPath);
 
   const regclientInstall = new RegclientInstall();
-  const regclientBinPath = await regclientInstall.download('v0.8.2', true);
+  const regclientBinPath = await regclientInstall.download(regclientVersion, true);
   await regclientInstall.install(regclientBinPath);
 }, 100000);
 

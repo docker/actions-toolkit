@@ -18,7 +18,9 @@ on:
 
 env:
   NODE_VERSION: "24"
+  # renovate: datasource=github-releases depName=docker/buildx
   BUILDX_VERSION: "v0.39.1"
+  # renovate: datasource=github-releases depName=moby/buildkit
   BUILDKIT_IMAGE: "moby/buildkit:v0.35.1"
 
 jobs:
@@ -96,6 +98,11 @@ jobs:
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
+            const ubuntu = 'ubuntu-26.04'; // renovate: runner
+            const ubuntuArm = 'ubuntu-26.04-arm'; // renovate: runner
+            const macos = 'macos-26-large'; // renovate: runner
+            const windows = 'windows-2025'; // renovate: runner
+
             let tests = [];
             await core.group(`Get tests`, async () => {
               const res = await exec.getExecOutput('yarn', ['run', 'test:itg-list'], {
@@ -112,10 +119,10 @@ jobs:
             });
             await core.group(`Set includes`, async () => {
               let includes = [];
-              for (const os of ['ubuntu-26.04', 'ubuntu-26.04-arm', 'macos-26-large', 'windows-2025']) {
+              for (const os of [ubuntu, ubuntuArm, macos, windows]) {
                 for (const test of tests) {
                   if (test === 'docker/install.test.itg.ts') {
-                    if (os !== 'windows-2025') {
+                    if (os !== windows) {
                       includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'image', docker_install_version: '27.3.1' });
                       includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'image', docker_install_version: 'master' });
                       includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'image', docker_install_version: 'latest' });
@@ -123,14 +130,14 @@ jobs:
                     includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'archive', docker_install_version: 'v26.1.4' });
                     includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'archive', docker_install_version: 'latest' });
                     includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'archive', docker_install_version: 'v29.0.0-rc.1', docker_install_channel: 'test' });
-                    if (os === 'ubuntu-26.04') {
+                    if (os === ubuntu) {
                       includes.push({ os: os, test: test, test_name: 'rootless', docker_install_type: 'image', docker_install_version: 'latest' });
                       includes.push({ os: os, test: test, test_name: 'rootless', docker_install_type: 'archive', docker_install_version: 'latest' });
                     }
-                    if (os === 'macos-26-large') {
+                    if (os === macos) {
                       includes.push({ os: os, test: test, test_name: 'vz', docker_install_type: 'archive', docker_install_version: 'latest' });
                     }
-                    if (os !== 'windows-2025') {
+                    if (os !== windows) {
                       includes.push({ os: os, test: test, test_name: 'tcp', docker_install_type: 'image', docker_install_version: 'latest' });
                     }
                     includes.push({ os: os, test: test, test_name: 'tcp', docker_install_type: 'archive', docker_install_version: 'latest' });

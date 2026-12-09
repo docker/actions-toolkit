@@ -1,0 +1,109 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    "helpers:pinGitHubActionDigestsToSemver",
+    "helpers:githubDigestChangelogs",
+    ":gitSignOff"
+  ],
+  // Integration tests contain tool versions tracked by the regex manager.
+  "ignorePresets": [":ignoreModulesAndTests"],
+  "enabledManagers": ["github-actions", "npm", "custom.regex"],
+  "prConcurrentLimit": 20,
+  "prHourlyLimit": 0,
+  "minimumReleaseAge": "2 days",
+  "internalChecksFilter": "strict",
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "commitMessageSuffix": ""
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["at any time"]
+  },
+  "labels": ["dependencies", "bot"],
+  "semanticCommits": "disabled",
+  "commitMessagePrefix": "deps{{#if isVulnerabilityAlert}}(security){{/if}}:",
+  "customManagers": [
+    {
+      // Track runner labels embedded in the integration test matrix script.
+      "customType": "regex",
+      "managerFilePatterns": [".github/workflows/test.yml"],
+      "matchStrings": [
+        "const \\w+ = '(?<depName>ubuntu|macos|windows)-(?<currentValue>[0-9]+(?:\\.[0-9]+)?(?:-arm|-large)?)'; // renovate: runner"
+      ],
+      "datasourceTemplate": "github-runners",
+      "versioningTemplate": "docker"
+    },
+    {
+      // Add new Ubuntu runners while keeping the previous versions for coverage.
+      "customType": "regex",
+      "managerFilePatterns": [".github/workflows/virtual-env.yml"],
+      "matchStrings": [
+        "(?<indentation>[ \\t]*)- ubuntu-(?<currentValue>[0-9]+\\.[0-9]+(?:-arm)?) # renovate: runner"
+      ],
+      "depNameTemplate": "ubuntu",
+      "datasourceTemplate": "github-runners",
+      "versioningTemplate": "docker",
+      "autoReplaceStringTemplate": "{{{indentation}}}- ubuntu-{{{newValue}}} # renovate: runner\n{{{indentation}}}- ubuntu-{{{currentValue}}}"
+    },
+    {
+      "customType": "regex",
+      "managerFilePatterns": [
+        "dev.Dockerfile",
+        "hack/dockerfiles/license.Dockerfile",
+        ".github/workflows/test.yml",
+        "src/docker/assets.ts",
+        "__tests__/docker/install.test.itg.ts",
+        "__tests__/sigstore/sigstore.test.itg.ts"
+      ],
+      "matchStrings": [
+        "renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)[ \\t]*\\r?\\n[ \\t]*(?:ARG \\w+=|\\w+: \"(?:moby/buildkit:)?|(?:export )?const \\w+ = ')v?(?<currentValue>[0-9][0-9A-Za-z.+-]*)"
+      ]
+    }
+  ],
+  "packageRules": [
+    {
+      // Raise the lower bound in package.json and use the npm commit scope.
+      "matchManagers": ["npm"],
+      "rangeStrategy": "bump",
+      "commitMessagePrefix": "deps(npm{{#if isVulnerabilityAlert}},security{{/if}}):"
+    },
+    {
+      // Use the CI commit scope for GitHub Actions updates.
+      "matchManagers": ["github-actions"],
+      "commitMessagePrefix": "deps(ci{{#if isVulnerabilityAlert}},security{{/if}}):"
+    },
+    {
+      // Keep direct dev dependency upgrades manual so related tools can move together.
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["devDependencies"],
+      "enabled": false
+    },
+    {
+      // Exclude Dockerfile frontend releases such as dockerfile/v1.29.0.
+      "matchDepNames": ["moby/buildkit"],
+      "extractVersion": "^v(?<version>.+)$"
+    },
+    {
+      // Test new Buildx and BuildKit releases, including prereleases, without a cooldown.
+      "matchDepNames": ["docker/buildx", "moby/buildkit"],
+      "versioning": "semver",
+      "minimumReleaseAge": null,
+      "ignoreUnstable": false,
+      "respectLatest": false
+    },
+    {
+      // Keep image versions on major.minor tags so patch updates follow those tags.
+      "matchDepNames": ["dockereng/cli-bin", "alpine", "golang"],
+      "allowedVersions": "/^[0-9]+\\.[0-9]+$/"
+    },
+    {
+      // Show the dependency and both versions in bump titles, omitting leading v prefixes.
+      "matchUpdateTypes": ["major", "minor", "patch"],
+      "commitMessageAction": "bump",
+      "commitMessageTopic": "{{{depName}}}",
+      "commitMessageExtra": "from {{{replace '^v' '' currentValue}}} to {{{replace '^v' '' newValue}}}"
+    }
+  ]
+}

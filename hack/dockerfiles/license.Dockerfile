@@ -14,10 +14,14 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-ARG ADDLICENSE_VERSION="v1.2.0"
-ARG ALPINE_VERSION="3.23"
-ARG GO_VERSION="1.26"
-ARG XX_VERSION="1.9.0"
+# renovate: datasource=github-tags depName=google/addlicense
+ARG ADDLICENSE_VERSION=v1.2.0
+# renovate: datasource=docker depName=alpine
+ARG ALPINE_VERSION=3.23
+# renovate: datasource=docker depName=golang
+ARG GO_VERSION=1.26
+# renovate: datasource=docker depName=tonistiigi/xx
+ARG XX_VERSION=1.9.0
 
 ARG LICENSE_HOLDER="actions-toolkit authors"
 ARG LICENSE_TYPE="apache"
