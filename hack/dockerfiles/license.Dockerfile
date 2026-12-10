@@ -21,7 +21,7 @@ ARG ALPINE_VERSION=3.23
 # renovate: datasource=docker depName=golang
 ARG GO_VERSION=1.26
 # renovate: datasource=docker depName=tonistiigi/xx
-ARG XX_VERSION=1.9.0
+ARG XX_VERSION=1.10.0
 
 ARG LICENSE_HOLDER="actions-toolkit authors"
 ARG LICENSE_TYPE="apache"
