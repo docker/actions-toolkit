@@ -26,6 +26,7 @@ import {Install as UndockInstall} from '../../src/undock/install.js';
 import {Exec} from '../../src/exec.js';
 
 const tmpDir = () => fs.mkdtempSync(path.join(process.env.TEMP || os.tmpdir(), 'docker-install-itg-'));
+const installTimeout = (os.platform() === 'darwin' ? 90 : 30) * 60 * 1000;
 
 beforeAll(async () => {
   const undockInstall = new UndockInstall();
@@ -60,7 +61,7 @@ describe('root', () => {
           expect(JSON.parse(out.stdout)).toContain('actions-toolkit=config-loaded');
         })
       ).resolves.not.toThrow();
-    }, 30 * 60 * 1000);
+    }, installTimeout);
 });
 
 describe.skipIf(os.platform() !== 'darwin')('vz', () => {
@@ -145,7 +146,7 @@ describe('tcp', () => {
         })
       ).resolves.not.toThrow();
     },
-    30 * 60 * 1000
+    installTimeout
   );
 });
 

@@ -205,6 +205,22 @@ jobs:
         name: Install
         run: yarn install --immutable
       -
+        name: Prepare Homebrew Python for QEMU
+        if: runner.os == 'macOS' && matrix.test == 'docker/install.test.itg.ts' && (matrix.test_name == 'root' || matrix.test_name == 'tcp')
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: '1'
+        run: |
+          if ! command -v "qemu-system-$(uname -m)" >/dev/null; then
+            # QEMU's Python dependency varies by runner. Install the matching
+            # formula first so Homebrew can overwrite conflicting Python links.
+            deps=$(brew deps --include-build qemu)
+            while IFS= read -r dep; do
+              case "$dep" in
+                python@[0-9]*) brew install --overwrite "$dep" ;;
+              esac
+            done <<< "$deps"
+          fi
+      -
         name: Test
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
