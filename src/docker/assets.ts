@@ -29,6 +29,7 @@ export const limaYaml = (): string => {
   return get('lima.yaml', limaYamlData);
 };
 
+// renovate: datasource=github-releases depName=crazy-max/undock
 export const limaUndockVersion = '0.15.0';
 
 const get = (filename: string, data: string, mode?: string): string => {
