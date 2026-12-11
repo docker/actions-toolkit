@@ -1,8 +1,14 @@
 {
   "latest": {
-    "id": 457269512,
-    "tag_name": "docker-v29.10.1",
-    "html_url": "https://github.com/moby/moby/releases/tag/docker-v29.10.1",
+    "id": 477365846,
+    "tag_name": "docker-v29.10.2",
+    "html_url": "https://github.com/moby/moby/releases/tag/docker-v29.10.2",
+    "assets": []
+  },
+  "v29.10.2": {
+    "id": 477365846,
+    "tag_name": "docker-v29.10.2",
+    "html_url": "https://github.com/moby/moby/releases/tag/docker-v29.10.2",
     "assets": []
   },
   "v29.10.1": {
@@ -18,9 +24,9 @@
     "assets": []
   },
   "edge": {
-    "id": 457269512,
-    "tag_name": "docker-v29.10.1",
-    "html_url": "https://github.com/moby/moby/releases/tag/docker-v29.10.1",
+    "id": 477365846,
+    "tag_name": "docker-v29.10.2",
+    "html_url": "https://github.com/moby/moby/releases/tag/docker-v29.10.2",
     "assets": []
   },
   "v29.10.0-rc.2": {
