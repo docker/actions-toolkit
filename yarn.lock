@@ -504,7 +504,7 @@ __metadata:
     gunzip-maybe: "npm:^1.4.2"
     handlebars: "npm:^4.7.10"
     he: "npm:^2.0.0"
-    js-yaml: "npm:^5.5.1"
+    js-yaml: "npm:^5.6.0"
     jwt-decode: "npm:^4.0.0"
     prettier: "npm:^3.8.1"
     rimraf: "npm:^6.1.3"
@@ -3202,14 +3202,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:^5.5.1":
-  version: 5.5.1
-  resolution: "js-yaml@npm:5.5.1"
+"js-yaml@npm:^5.6.0":
+  version: 5.6.0
+  resolution: "js-yaml@npm:5.6.0"
   dependencies:
     argparse: "npm:^3.0.3"
   bin:
     js-yaml: bin/js-yaml.mjs
-  checksum: 10/8fda01150e575cc969d5243c17bbfcc09ed3b74e6460b81f76a31859e76ff9ff120641390d3f5ccf99d29816488345704d5884351f14c4259838fb4ae2ccca89
+  checksum: 10/0bbf8ba6010b3e9c0ab78ce13894487c5c8998d6ce3374e5e76d2d3a80f6f8cf994089eee57ba8646b266d093a0b09d0b6993538b3f0f08f8894c8c9b65319df
   languageName: node
   linkType: hard
 
