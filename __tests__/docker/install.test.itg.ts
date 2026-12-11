@@ -31,7 +31,7 @@ const installTimeout = (os.platform() === 'darwin' ? 90 : 30) * 60 * 1000;
 // renovate: datasource=github-releases depName=crazy-max/undock
 const undockVersion = 'v0.15.0';
 // renovate: datasource=github-releases depName=regclient/regclient
-const regclientVersion = 'v0.8.2';
+const regclientVersion = 'v0.12.0';
 
 beforeAll(async () => {
   const undockInstall = new UndockInstall();
