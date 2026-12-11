@@ -29,7 +29,7 @@ const tmpDir = () => fs.mkdtempSync(path.join(process.env.TEMP || os.tmpdir(), '
 const installTimeout = (os.platform() === 'darwin' ? 90 : 30) * 60 * 1000;
 
 // renovate: datasource=github-releases depName=crazy-max/undock
-const undockVersion = 'v0.12.0';
+const undockVersion = 'v0.15.0';
 // renovate: datasource=github-releases depName=regclient/regclient
 const regclientVersion = 'v0.8.2';
 
