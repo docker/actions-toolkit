@@ -15,6 +15,7 @@
  */
 
 import {createHash} from 'crypto';
+import {createReadStream} from 'fs';
 import fs from 'fs/promises';
 import os from 'os';
 import path from 'path';
@@ -44,7 +45,7 @@ export class Install {
   public async download(v: string, ghaNoCache?: boolean): Promise<string> {
     const version = await Install.getDownloadVersion(v);
     const release = await Install.getRelease(version, this.githubToken);
-    const vspec = await this.vspec(release.tag_name);
+    const vspec = this.vspec(release.tag_name);
     if (!semver.valid(vspec)) {
       throw new Error(`Invalid Lima version "${release.tag_name}".`);
     }
@@ -74,9 +75,7 @@ export class Install {
 
     const cached = await cache.find();
     if (cached) {
-      const digest = createHash('sha256')
-        .update(await fs.readFile(cached))
-        .digest('hex');
+      const digest = await Install.archiveDigest(cached).catch(() => undefined);
       if (digest === checksum[1]) {
         core.info(`Lima archive found in ${cached}`);
         return cached;
@@ -86,9 +85,7 @@ export class Install {
 
     core.info(`Downloading ${downloadURL}`);
     const archive = await tc.downloadTool(downloadURL);
-    const digest = createHash('sha256')
-      .update(await fs.readFile(archive))
-      .digest('hex');
+    const digest = await Install.archiveDigest(archive);
     if (digest !== checksum[1]) {
       throw new Error(`SHA-256 checksum mismatch for ${filename}`);
     }
@@ -123,7 +120,15 @@ export class Install {
     }
   }
 
-  private async vspec(version: string): Promise<string> {
+  private static async archiveDigest(archive: string): Promise<string> {
+    const hash = createHash('sha256');
+    for await (const chunk of createReadStream(archive)) {
+      hash.update(chunk);
+    }
+    return hash.digest('hex');
+  }
+
+  private vspec(version: string): string {
     const v = version.replace(/^v+|v+$/g, '');
     core.info(`Use ${v} version spec cache key for ${version}`);
     return v;
@@ -145,7 +150,7 @@ export class Install {
   public static async getRelease(version: DownloadVersion, githubToken?: string): Promise<GitHubRelease> {
     const github = new GitHub({token: githubToken});
     const releases = await github.releases('Lima', version.contentOpts);
-    const release = releases[version.version];
+    const release = releases[version.version] ?? releases[`v${version.version}`];
     if (!release) {
       throw new Error(`Cannot find Lima release ${version.version} in releases JSON`);
     }

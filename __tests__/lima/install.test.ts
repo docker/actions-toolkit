@@ -96,19 +96,24 @@ describe('Lima release archives', () => {
     await expect(Install.getRelease(await Install.getDownloadVersion('unknown'))).rejects.toThrow('Cannot find Lima release unknown');
   });
 
+  it.each(['2.3.1', 'v2.3.1', '2.3.0-rc.0'])('resolves release %s', async version => {
+    const tag = version.startsWith('v') ? version : `v${version}`;
+    await expect(Install.getRelease(await Install.getDownloadVersion(version))).resolves.toEqual(releases[tag]);
+  });
+
   it('rejects a platform without a published asset', async () => {
     vi.spyOn(os, 'arch').mockReturnValue('ppc64');
     await expect(new Install().download('v2.3.1')).rejects.toThrow('no release archive for darwin/ppc64');
     expect(tc.downloadTool).not.toHaveBeenCalled();
   });
 
-  it('replaces a corrupt cached archive with a verified download', async () => {
+  it.each(['corrupt', 'missing'])('replaces a %s cached archive with a verified download', async state => {
     vi.spyOn(os, 'arch').mockReturnValue('arm64');
     const archive = path.join(tmp, 'fresh');
     const sums = path.join(tmp, 'SHA256SUMS');
     fs.writeFileSync(archive, 'fresh');
     fs.writeFileSync(sums, `${createHash('sha256').update('fresh').digest('hex')}  lima-2.3.1-Darwin-arm64.tar.gz`);
-    vi.mocked(Cache.prototype.find).mockResolvedValue(sums);
+    vi.mocked(Cache.prototype.find).mockResolvedValue(state === 'corrupt' ? sums : path.join(tmp, 'missing'));
     vi.mocked(tc.downloadTool).mockResolvedValueOnce(sums).mockResolvedValueOnce(archive);
     await expect(new Install().download('v2.3.1')).resolves.toBe(archive);
     expect(Cache.prototype.save).toHaveBeenCalledWith(archive);
@@ -123,13 +128,23 @@ describe('Lima release archives', () => {
     expect(Cache.prototype.save).not.toHaveBeenCalled();
   });
 
+  it('propagates read errors on a fresh download before caching it', async () => {
+    vi.spyOn(os, 'arch').mockReturnValue('arm64');
+    const sums = path.join(tmp, 'SHA256SUMS');
+    fs.writeFileSync(sums, `${'0'.repeat(64)}  lima-2.3.1-Darwin-arm64.tar.gz\n`);
+    vi.mocked(tc.downloadTool).mockResolvedValueOnce(sums).mockResolvedValueOnce(path.join(tmp, 'missing'));
+    await expect(new Install().download('v2.3.1')).rejects.toMatchObject({code: 'ENOENT'});
+    expect(Cache.prototype.save).not.toHaveBeenCalled();
+  });
+
   it('restores the resolved latest release without downloading it again', async () => {
     vi.spyOn(os, 'arch').mockReturnValue('x64');
     vi.mocked(GitHub.prototype.releases).mockResolvedValue({latest: releases['v2.3.1']});
     const archive = path.join(tmp, 'restored');
     const sums = path.join(tmp, 'SHA256SUMS');
-    fs.writeFileSync(archive, 'verified');
-    fs.writeFileSync(sums, `${createHash('sha256').update('verified').digest('hex')}  lima-2.3.1-Darwin-x86_64.tar.gz`);
+    const contents = Buffer.alloc(256 * 1024, 'verified');
+    fs.writeFileSync(archive, contents);
+    fs.writeFileSync(sums, `${createHash('sha256').update(contents).digest('hex')}  lima-2.3.1-Darwin-x86_64.tar.gz`);
     vi.mocked(tc.downloadTool).mockResolvedValueOnce(sums);
     vi.mocked(Cache.prototype.find).mockResolvedValue(archive);
     await expect(new Install().download('latest')).resolves.toBe(archive);
