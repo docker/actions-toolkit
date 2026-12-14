@@ -121,38 +121,12 @@ jobs:
               let includes = [];
               for (const os of [ubuntu, ubuntuArm, macos, windows]) {
                 for (const test of tests) {
-                  if (test === 'docker/install.test.itg.ts') {
-                    if (os !== windows) {
-                      includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'image', docker_install_version: '27.3.1' });
-                      includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'image', docker_install_version: 'master' });
-                      includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'image', docker_install_version: 'latest' });
-                    }
-                    includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'archive', docker_install_version: 'v26.1.4' });
-                    includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'archive', docker_install_version: 'latest' });
-                    includes.push({ os: os, test: test, test_name: 'root', docker_install_type: 'archive', docker_install_version: 'v29.0.0-rc.1', docker_install_channel: 'test' });
-                    if (os === ubuntu) {
-                      includes.push({ os: os, test: test, test_name: 'rootless', docker_install_type: 'image', docker_install_version: 'latest' });
-                      includes.push({ os: os, test: test, test_name: 'rootless', docker_install_type: 'archive', docker_install_version: 'latest' });
-                    }
-                    if (os === macos) {
-                      includes.push({ os: os, test: test, test_name: 'vz', docker_install_type: 'archive', docker_install_version: 'latest' });
-                    }
-                    if (os !== windows) {
-                      includes.push({ os: os, test: test, test_name: 'tcp', docker_install_type: 'image', docker_install_version: 'latest' });
-                    }
-                    includes.push({ os: os, test: test, test_name: 'tcp', docker_install_type: 'archive', docker_install_version: 'latest' });
-                  } else {
-                    includes.push({ os: os, test: test });
-                  }
+                  includes.push({ os: os, test: test });
                 }
               }
               core.info(`includes: ${JSON.stringify(includes)}`);
               core.setOutput('includes', JSON.stringify(includes));
             });
-      -
-        name: Show matrix
-        run: |
-          echo ${{ steps.tests.outputs.matrix }}
 
   test-itg:
     runs-on: ${{ matrix.os }}
@@ -212,40 +186,16 @@ jobs:
         name: Install
         run: yarn install --immutable
       -
-        name: Prepare Homebrew Python for QEMU
-        if: runner.os == 'macOS' && matrix.test == 'docker/install.test.itg.ts' && (matrix.test_name == 'root' || matrix.test_name == 'tcp')
-        env:
-          HOMEBREW_NO_AUTO_UPDATE: '1'
-        run: |
-          if ! command -v "qemu-system-$(uname -m)" >/dev/null; then
-            # QEMU's Python dependency varies by runner. Install the matching
-            # formula first so Homebrew can overwrite conflicting Python links.
-            deps=$(brew deps --include-build qemu)
-            while IFS= read -r dep; do
-              case "$dep" in
-                python@[0-9]*) brew install --overwrite "$dep" ;;
-              esac
-            done <<< "$deps"
-          fi
-      -
         name: Test
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
-            const testName = `${{ matrix.test_name }}`;
-            let args = ['test:itg-coverage'];
-            if (testName) {
-              args.push(`--testNamePattern=^${testName} `);
-            }
-            args.push(`__tests__/${{ matrix.test }}`, `--coverage.reportsDirectory=./coverage`);
-            await exec.exec('yarn', args);
+            await exec.exec('yarn', ['test:itg-coverage', `__tests__/${process.env.TEST_FILE}`, '--coverage.reportsDirectory=./coverage']);
         env:
+          TEST_FILE: ${{ matrix.test }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CTN_BUILDER_NAME: ${{ steps.builder.outputs.name }}
           TEST_FOR_SUMMARY: ${{ secrets.TEST_FOR_SUMMARY }}
-          DOCKER_INSTALL_TYPE: ${{ matrix.docker_install_type }}
-          DOCKER_INSTALL_VERSION: ${{ matrix.docker_install_version }}
-          DOCKER_INSTALL_CHANNEL: ${{ matrix.docker_install_channel }}
       -
         name: Check coverage
         run: |
