@@ -58,7 +58,7 @@ export class Git {
           })
         ).data[0].sha;
       } catch (e) {
-        throw new Error(`Cannot find remote ref for ${repo}#${ref}: ${e.message}`);
+        throw new Error(`Cannot find remote ref for ${repo}#${ref}: ${e.message}`, {cause: e});
       }
     }
     // otherwise we fall back to git ls-remote

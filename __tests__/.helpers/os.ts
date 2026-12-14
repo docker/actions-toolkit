@@ -22,7 +22,7 @@ export const mockPlatform = (platform: NodeJS.Platform) => {
 };
 
 export const mockArch = (arch: string) => {
-  return vi.spyOn(os, 'arch').mockImplementation(() => arch);
+  return vi.spyOn(os, 'arch').mockReturnValue(arch as NodeJS.Architecture);
 };
 
 export const mockHomedir = (dir: string) => {

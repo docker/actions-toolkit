@@ -66,7 +66,7 @@ export class GitHubSummary {
           .addBreak()
           .addRaw(`Build records include details such as timing, dependencies, results, logs, traces, and other information about a build. `)
           .addRaw(addLink('Learn more', 'https://www.docker.com/blog/new-beta-feature-deep-dive-into-github-actions-docker-builds-with-docker-desktop/?utm_source=github&utm_medium=actions'))
-        .addRaw('</p>')
+        .addRaw('</p>');
       } else {
         // prettier-ignore
         sum.addRaw(`<p>`)
@@ -74,7 +74,7 @@ export class GitHubSummary {
           .addBreak()
           .addRaw(`Build records include details such as timing, dependencies, results, logs, traces, and other information about a build. `)
           .addRaw(addLink('Learn more', 'https://www.docker.com/blog/new-beta-feature-deep-dive-into-github-actions-docker-builds-with-docker-desktop/?utm_source=github&utm_medium=actions'))
-        .addRaw('</p>')
+        .addRaw('</p>');
       }
 
       // prettier-ignore

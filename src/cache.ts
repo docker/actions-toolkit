@@ -129,7 +129,7 @@ export class Cache {
     try {
       cacheState = <CachePostState>JSON.parse(state);
     } catch (e) {
-      throw new Error(`Failed to parse cache post state: ${e}`);
+      throw new Error(`Failed to parse cache post state: ${e}`, {cause: e});
     }
     if (!cacheState.dir || !cacheState.key) {
       throw new Error(`Invalid cache post state: ${state}`);

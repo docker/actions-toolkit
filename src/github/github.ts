@@ -163,7 +163,7 @@ export class GitHub {
     try {
       jwt = GitHub.actionsRuntimeToken;
     } catch (e) {
-      throw new Error(`Cannot parse GitHub Actions Runtime Token: ${e.message}`);
+      throw new Error(`Cannot parse GitHub Actions Runtime Token: ${e.message}`, {cause: e});
     }
     if (!jwt) {
       throw new Error(`ACTIONS_RUNTIME_TOKEN not set`);
@@ -191,7 +191,7 @@ export class GitHub {
         core.info(`${ac.Scope}: ${permission}`);
       });
     } catch (e) {
-      throw new Error(`Cannot parse GitHub Actions Runtime Token ACs: ${e.message}`);
+      throw new Error(`Cannot parse GitHub Actions Runtime Token ACs: ${e.message}`, {cause: e});
     }
   }
 }
