@@ -19,7 +19,7 @@ ARG ADDLICENSE_VERSION=v1.2.0
 # renovate: datasource=docker depName=alpine
 ARG ALPINE_VERSION=3.25
 # renovate: datasource=docker depName=golang
-ARG GO_VERSION=1.26
+ARG GO_VERSION=1.27
 # renovate: datasource=docker depName=tonistiigi/xx
 ARG XX_VERSION=1.10.0
 
