@@ -25,9 +25,13 @@ afterEach(() => {
 });
 
 describe('writeBuildSummary', () => {
-  test.each([1, 11])('escapes a build error with %i lines', async lines => {
-    const error = Array(lines).fill('unknown instruction: <tag> & value').join('\n');
-    const encodedError = Array(lines).fill('unknown instruction: &#x3C;tag&#x3E; &#x26; value').join('\n');
+  const message = 'unknown instruction: </code> & "`café`" \'🚀\'\t';
+  const encoded = 'unknown instruction: &#x3C;/code&#x3E; &#x26; &#x22;&#x60;caf&#xE9;&#x60;&#x22; &#x27;&#x1F680;&#x27;&#x9;';
+  test.each([
+    {name: 'single line', error: message, encodedError: encoded, collapsed: false},
+    {name: 'long message', error: Array(11).fill(message).join('\n'), encodedError: Array(11).fill(encoded).join('\n'), collapsed: true},
+    {name: 'control characters and lone surrogate', error: '\0\r\x7F\x80\x81\uD800', encodedError: '\0\r&#x7F;\x80&#x81;&#xD800;', collapsed: false}
+  ])('escapes a build error with $name', async ({error, encodedError, collapsed}) => {
     const write = vi.spyOn(core.summary, 'write').mockResolvedValue(core.summary);
 
     await GitHubSummary.writeBuildSummary({
@@ -53,6 +57,6 @@ describe('writeBuildSummary', () => {
 
     expect(write).toHaveBeenCalledOnce();
     expect(core.summary.stringify()).toContain(`<pre lang="text"><code>${encodedError}</code></pre>`);
-    expect(core.summary.stringify().includes('<details><summary><strong>Error</strong></summary>')).toBe(lines > 10);
+    expect(core.summary.stringify().includes('<details><summary><strong>Error</strong></summary>')).toBe(collapsed);
   });
 });

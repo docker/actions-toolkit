@@ -14,7 +14,6 @@
  * limitations under the License.
  */
 
-import * as he from 'he';
 import {dump as yamldump} from 'js-yaml';
 import os from 'os';
 import * as core from '@actions/core';
@@ -131,12 +130,16 @@ export class GitHubSummary {
 
       // Build error
       if (buildError) {
+        // Keep line breaks and avoid numeric references that HTML remaps to Windows-1252.
+        // eslint-disable-next-line no-control-regex
+        const charsToEncode = /[&<>"'`\x01-\x09\x0B\x0C\x0E-\x1F\x7F\x81\x8D\x8F\x90\x9D\xA0-\u{10FFFF}]/gu;
+        const encodedError = buildError.replace(charsToEncode, char => `&#x${char.codePointAt(0)!.toString(16).toUpperCase()};`);
         sum.addRaw(`<blockquote>`);
         if (Util.countLines(buildError) > 10) {
           // prettier-ignore
           sum
           .addRaw(`<details><summary><strong>Error</strong></summary>`)
-            .addCodeBlock(he.encode(buildError), 'text')
+            .addCodeBlock(encodedError, 'text')
           .addRaw(`</details>`);
         } else {
           // prettier-ignore
@@ -144,7 +147,7 @@ export class GitHubSummary {
           .addRaw(`<strong>Error</strong>`)
           .addBreak()
           .addRaw(`<p>`)
-            .addCodeBlock(he.encode(buildError), 'text')
+            .addCodeBlock(encodedError, 'text')
           .addRaw(`</p>`);
         }
         sum.addRaw(`</blockquote>`);
