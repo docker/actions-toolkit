@@ -1,0 +1,64 @@
+name: lima-releases-json
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */12 * * *'
+  push:
+    branches:
+      - 'main'
+  pull_request:
+    paths:
+      - '.github/workflows/lima-releases-json.yml'
+
+jobs:
+  generate:
+    uses: crazy-max/.github/.github/workflows/releases-json.yml@f91220cba053bd54299ba645a599ee8ed436f222 # v1.11.0
+    with:
+      repository: lima-vm/lima
+      artifact_name: lima-releases-json
+      filename: lima-releases.json
+
+  open-pr:
+    runs-on: ubuntu-26.04
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
+      pull-requests: write
+    needs:
+      - generate
+    steps:
+      -
+        name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      -
+        name: Download
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: lima-releases-json
+          path: .github
+      -
+        name: Commit changes
+        run: |
+          git add -A .
+      -
+        name: Create PR
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1  # v8.1.3
+        with:
+          base: main
+          branch: bot/lima-releases-json
+          commit-message: "github: update .github/lima-releases.json"
+          signoff: true
+          sign-commits: true
+          delete-branch: true
+          title: "Update `.github/lima-releases.json`"
+          body: |
+            Update `.github/lima-releases.json` to keep in sync with [https://github.com/lima-vm/lima](https://github.com/lima-vm/lima).
+          draft: false

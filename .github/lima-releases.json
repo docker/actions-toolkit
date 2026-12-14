@@ -1,0 +1,1736 @@
+{
+  "latest": {
+    "id": 472434862,
+    "tag_name": "v2.3.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.3.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-sbom.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/schema-limayaml.json"
+    ]
+  },
+  "v2.3.1": {
+    "id": 472434862,
+    "tag_name": "v2.3.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.3.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-sbom.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/schema-limayaml.json"
+    ]
+  },
+  "v2.3.0": {
+    "id": 436616712,
+    "tag_name": "v2.3.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.3.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-sbom.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-additional-guestagents-2.3.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-additional-guestagents-2.3.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-additional-guestagents-2.3.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-additional-guestagents-2.3.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-additional-guestagents-2.3.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-additional-guestagents-2.3.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0/schema-limayaml.json"
+    ]
+  },
+  "edge": {
+    "id": 472434862,
+    "tag_name": "v2.3.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.3.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-sbom.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.1/schema-limayaml.json"
+    ]
+  },
+  "v2.3.0-rc.0": {
+    "id": 429225136,
+    "tag_name": "v2.3.0-rc.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.3.0-rc.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-2.3.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-2.3.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-2.3.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-2.3.0-rc.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-2.3.0-rc.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-2.3.0-rc.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-2.3.0-rc.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-2.3.0-rc.0-sbom.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-additional-guestagents-2.3.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-additional-guestagents-2.3.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-additional-guestagents-2.3.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-additional-guestagents-2.3.0-rc.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-additional-guestagents-2.3.0-rc.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/lima-additional-guestagents-2.3.0-rc.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-rc.0/schema-limayaml.json"
+    ]
+  },
+  "v2.3.0-beta.1": {
+    "id": 402526032,
+    "tag_name": "v2.3.0-beta.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.3.0-beta.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-2.3.0-beta.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-2.3.0-beta.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-2.3.0-beta.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-2.3.0-beta.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-2.3.0-beta.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-2.3.0-beta.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-2.3.0-beta.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-2.3.0-beta.1-sbom.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-additional-guestagents-2.3.0-beta.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-additional-guestagents-2.3.0-beta.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-additional-guestagents-2.3.0-beta.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-additional-guestagents-2.3.0-beta.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-additional-guestagents-2.3.0-beta.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/lima-additional-guestagents-2.3.0-beta.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.1/schema-limayaml.json"
+    ]
+  },
+  "v2.2.1": {
+    "id": 402515596,
+    "tag_name": "v2.2.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.2.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-2.2.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-2.2.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-2.2.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-2.2.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-2.2.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-2.2.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-2.2.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-additional-guestagents-2.2.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-additional-guestagents-2.2.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-additional-guestagents-2.2.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-additional-guestagents-2.2.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-additional-guestagents-2.2.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.1/lima-additional-guestagents-2.2.1-Windows-ARM64.zip"
+    ]
+  },
+  "v2.3.0-beta.0": {
+    "id": 380250352,
+    "tag_name": "v2.3.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.3.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-2.3.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-2.3.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-2.3.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-2.3.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-2.3.0-beta.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-2.3.0-beta.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-2.3.0-beta.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-additional-guestagents-2.3.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-additional-guestagents-2.3.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-additional-guestagents-2.3.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-additional-guestagents-2.3.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-additional-guestagents-2.3.0-beta.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/lima-additional-guestagents-2.3.0-beta.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.3.0-beta.0/schema-limayaml.json"
+    ]
+  },
+  "v2.2.0": {
+    "id": 357433572,
+    "tag_name": "v2.2.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.2.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-2.2.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-2.2.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-2.2.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-2.2.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-2.2.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-2.2.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-2.2.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-additional-guestagents-2.2.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-additional-guestagents-2.2.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-additional-guestagents-2.2.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-additional-guestagents-2.2.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-additional-guestagents-2.2.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0/lima-additional-guestagents-2.2.0-Windows-ARM64.zip"
+    ]
+  },
+  "v2.2.0-rc.0": {
+    "id": 354861306,
+    "tag_name": "v2.2.0-rc.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.2.0-rc.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-2.2.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-2.2.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-2.2.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-2.2.0-rc.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-2.2.0-rc.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-2.2.0-rc.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-2.2.0-rc.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-additional-guestagents-2.2.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-additional-guestagents-2.2.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-additional-guestagents-2.2.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-additional-guestagents-2.2.0-rc.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-additional-guestagents-2.2.0-rc.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-rc.0/lima-additional-guestagents-2.2.0-rc.0-Windows-ARM64.zip"
+    ]
+  },
+  "v2.1.4": {
+    "id": 348353944,
+    "tag_name": "v2.1.4",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.4",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-2.1.4-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-2.1.4-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-2.1.4-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-2.1.4-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-2.1.4-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-2.1.4-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-2.1.4-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-additional-guestagents-2.1.4-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-additional-guestagents-2.1.4-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-additional-guestagents-2.1.4-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-additional-guestagents-2.1.4-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-additional-guestagents-2.1.4-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.4/lima-additional-guestagents-2.1.4-Windows-ARM64.zip"
+    ]
+  },
+  "v2.2.0-beta.0": {
+    "id": 348010582,
+    "tag_name": "v2.2.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.2.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-2.2.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-2.2.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-2.2.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-2.2.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-2.2.0-beta.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-2.2.0-beta.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-2.2.0-beta.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-additional-guestagents-2.2.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-additional-guestagents-2.2.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-additional-guestagents-2.2.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-additional-guestagents-2.2.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-additional-guestagents-2.2.0-beta.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.2.0-beta.0/lima-additional-guestagents-2.2.0-beta.0-Windows-ARM64.zip"
+    ]
+  },
+  "v2.1.3": {
+    "id": 341921874,
+    "tag_name": "v2.1.3",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.3",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-2.1.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-2.1.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-2.1.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-2.1.3-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-2.1.3-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-2.1.3-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-2.1.3-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-additional-guestagents-2.1.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-additional-guestagents-2.1.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-additional-guestagents-2.1.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-additional-guestagents-2.1.3-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-additional-guestagents-2.1.3-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.3/lima-additional-guestagents-2.1.3-Windows-ARM64.zip"
+    ]
+  },
+  "v2.1.2": {
+    "id": 332384362,
+    "tag_name": "v2.1.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-2.1.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-2.1.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-2.1.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-2.1.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-2.1.2-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-2.1.2-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-2.1.2-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-additional-guestagents-2.1.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-additional-guestagents-2.1.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-additional-guestagents-2.1.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-additional-guestagents-2.1.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-additional-guestagents-2.1.2-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2/lima-additional-guestagents-2.1.2-Windows-ARM64.zip"
+    ]
+  },
+  "v2.1.2-beta.0": {
+    "id": 315992827,
+    "tag_name": "v2.1.2-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.2-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-2.1.2-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-2.1.2-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-2.1.2-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-2.1.2-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-2.1.2-beta.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-2.1.2-beta.0-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-2.1.2-beta.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-additional-guestagents-2.1.2-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-additional-guestagents-2.1.2-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-additional-guestagents-2.1.2-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-additional-guestagents-2.1.2-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-additional-guestagents-2.1.2-beta.0-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.2-beta.0/lima-additional-guestagents-2.1.2-beta.0-Windows-ARM64.zip"
+    ]
+  },
+  "v2.1.1": {
+    "id": 305105619,
+    "tag_name": "v2.1.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-2.1.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-2.1.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-2.1.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-2.1.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-2.1.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-2.1.1-Windows-ARM64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-2.1.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-additional-guestagents-2.1.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-additional-guestagents-2.1.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-additional-guestagents-2.1.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-additional-guestagents-2.1.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-additional-guestagents-2.1.1-Windows-AMD64.zip",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.1/lima-additional-guestagents-2.1.1-Windows-ARM64.zip"
+    ]
+  },
+  "v2.1.0": {
+    "id": 297793907,
+    "tag_name": "v2.1.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/lima-2.1.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/lima-2.1.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/lima-2.1.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/lima-2.1.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/lima-2.1.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/lima-additional-guestagents-2.1.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/lima-additional-guestagents-2.1.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/lima-additional-guestagents-2.1.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0/lima-additional-guestagents-2.1.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.1.0-rc.1": {
+    "id": 297206791,
+    "tag_name": "v2.1.0-rc.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.0-rc.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/lima-2.1.0-rc.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/lima-2.1.0-rc.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/lima-2.1.0-rc.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/lima-2.1.0-rc.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/lima-2.1.0-rc.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/lima-additional-guestagents-2.1.0-rc.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/lima-additional-guestagents-2.1.0-rc.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/lima-additional-guestagents-2.1.0-rc.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.1/lima-additional-guestagents-2.1.0-rc.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.1.0-rc.0": {
+    "id": 296033593,
+    "tag_name": "v2.1.0-rc.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.0-rc.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/lima-2.1.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/lima-2.1.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/lima-2.1.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/lima-2.1.0-rc.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/lima-2.1.0-rc.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/lima-additional-guestagents-2.1.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/lima-additional-guestagents-2.1.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/lima-additional-guestagents-2.1.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-rc.0/lima-additional-guestagents-2.1.0-rc.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.1.0-beta.1": {
+    "id": 291923245,
+    "tag_name": "v2.1.0-beta.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.0-beta.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/lima-2.1.0-beta.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/lima-2.1.0-beta.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/lima-2.1.0-beta.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/lima-2.1.0-beta.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/lima-2.1.0-beta.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/lima-additional-guestagents-2.1.0-beta.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/lima-additional-guestagents-2.1.0-beta.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/lima-additional-guestagents-2.1.0-beta.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.1/lima-additional-guestagents-2.1.0-beta.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.1.0-beta.0": {
+    "id": 289937608,
+    "tag_name": "v2.1.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/lima-2.1.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/lima-2.1.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/lima-2.1.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/lima-2.1.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/lima-2.1.0-beta.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/lima-additional-guestagents-2.1.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/lima-additional-guestagents-2.1.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/lima-additional-guestagents-2.1.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-beta.0/lima-additional-guestagents-2.1.0-beta.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.1.0-alpha.0": {
+    "id": 281719883,
+    "tag_name": "v2.1.0-alpha.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.1.0-alpha.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/lima-2.1.0-alpha.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/lima-2.1.0-alpha.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/lima-2.1.0-alpha.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/lima-2.1.0-alpha.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/lima-2.1.0-alpha.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/lima-additional-guestagents-2.1.0-alpha.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/lima-additional-guestagents-2.1.0-alpha.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/lima-additional-guestagents-2.1.0-alpha.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.1.0-alpha.0/lima-additional-guestagents-2.1.0-alpha.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.3": {
+    "id": 272779703,
+    "tag_name": "v2.0.3",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.3",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/lima-2.0.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/lima-2.0.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/lima-2.0.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/lima-2.0.3-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/lima-2.0.3-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/lima-additional-guestagents-2.0.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/lima-additional-guestagents-2.0.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/lima-additional-guestagents-2.0.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.3/lima-additional-guestagents-2.0.3-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v1.2.3": {
+    "id": 272777485,
+    "tag_name": "v1.2.3",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.2.3",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/lima-1.2.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/lima-1.2.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/lima-1.2.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/lima-1.2.3-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/lima-1.2.3-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/lima-additional-guestagents-1.2.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/lima-additional-guestagents-1.2.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/lima-additional-guestagents-1.2.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.3/lima-additional-guestagents-1.2.3-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.2": {
+    "id": 264815215,
+    "tag_name": "v2.0.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/lima-2.0.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/lima-2.0.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/lima-2.0.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/lima-2.0.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/lima-2.0.2-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/lima-additional-guestagents-2.0.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/lima-additional-guestagents-2.0.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/lima-additional-guestagents-2.0.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.2/lima-additional-guestagents-2.0.2-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.1": {
+    "id": 260277115,
+    "tag_name": "v2.0.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/lima-2.0.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/lima-2.0.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/lima-2.0.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/lima-2.0.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/lima-2.0.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/lima-additional-guestagents-2.0.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/lima-additional-guestagents-2.0.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/lima-additional-guestagents-2.0.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.1/lima-additional-guestagents-2.0.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.0": {
+    "id": 260194376,
+    "tag_name": "v2.0.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/lima-2.0.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/lima-2.0.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/lima-2.0.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/lima-2.0.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/lima-2.0.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/lima-additional-guestagents-2.0.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/lima-additional-guestagents-2.0.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/lima-additional-guestagents-2.0.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0/lima-additional-guestagents-2.0.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v1.2.2": {
+    "id": 260181756,
+    "tag_name": "v1.2.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.2.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/lima-1.2.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/lima-1.2.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/lima-1.2.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/lima-1.2.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/lima-1.2.2-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/lima-additional-guestagents-1.2.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/lima-additional-guestagents-1.2.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/lima-additional-guestagents-1.2.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.2/lima-additional-guestagents-1.2.2-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.0-rc.1": {
+    "id": 259787119,
+    "tag_name": "v2.0.0-rc.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.0-rc.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/lima-2.0.0-rc.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/lima-2.0.0-rc.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/lima-2.0.0-rc.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/lima-2.0.0-rc.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/lima-2.0.0-rc.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/lima-additional-guestagents-2.0.0-rc.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/lima-additional-guestagents-2.0.0-rc.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/lima-additional-guestagents-2.0.0-rc.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.1/lima-additional-guestagents-2.0.0-rc.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.0-rc.0": {
+    "id": 259637517,
+    "tag_name": "v2.0.0-rc.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.0-rc.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/lima-2.0.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/lima-2.0.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/lima-2.0.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/lima-2.0.0-rc.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/lima-2.0.0-rc.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/lima-additional-guestagents-2.0.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/lima-additional-guestagents-2.0.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/lima-additional-guestagents-2.0.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-rc.0/lima-additional-guestagents-2.0.0-rc.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.0-beta.0": {
+    "id": 258330148,
+    "tag_name": "v2.0.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/lima-2.0.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/lima-2.0.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/lima-2.0.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/lima-2.0.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/lima-2.0.0-beta.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/lima-additional-guestagents-2.0.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/lima-additional-guestagents-2.0.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/lima-additional-guestagents-2.0.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-beta.0/lima-additional-guestagents-2.0.0-beta.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.0-alpha.2": {
+    "id": 251924774,
+    "tag_name": "v2.0.0-alpha.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.0-alpha.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/lima-2.0.0-alpha.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/lima-2.0.0-alpha.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/lima-2.0.0-alpha.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/lima-2.0.0-alpha.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/lima-2.0.0-alpha.2-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/lima-additional-guestagents-2.0.0-alpha.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/lima-additional-guestagents-2.0.0-alpha.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/lima-additional-guestagents-2.0.0-alpha.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.2/lima-additional-guestagents-2.0.0-alpha.2-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.0-alpha.1": {
+    "id": 249528937,
+    "tag_name": "v2.0.0-alpha.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.0-alpha.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/lima-2.0.0-alpha.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/lima-2.0.0-alpha.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/lima-2.0.0-alpha.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/lima-2.0.0-alpha.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/lima-2.0.0-alpha.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/lima-additional-guestagents-2.0.0-alpha.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/lima-additional-guestagents-2.0.0-alpha.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/lima-additional-guestagents-2.0.0-alpha.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.1/lima-additional-guestagents-2.0.0-alpha.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v2.0.0-alpha.0": {
+    "id": 245141740,
+    "tag_name": "v2.0.0-alpha.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v2.0.0-alpha.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/lima-2.0.0-alpha.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/lima-2.0.0-alpha.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/lima-2.0.0-alpha.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/lima-2.0.0-alpha.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/lima-2.0.0-alpha.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/lima-additional-guestagents-2.0.0-alpha.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/lima-additional-guestagents-2.0.0-alpha.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/lima-additional-guestagents-2.0.0-alpha.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v2.0.0-alpha.0/lima-additional-guestagents-2.0.0-alpha.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v1.2.1": {
+    "id": 233781022,
+    "tag_name": "v1.2.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.2.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/lima-1.2.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/lima-1.2.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/lima-1.2.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/lima-1.2.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/lima-1.2.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/lima-additional-guestagents-1.2.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/lima-additional-guestagents-1.2.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/lima-additional-guestagents-1.2.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.1/lima-additional-guestagents-1.2.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v1.2.0": {
+    "id": 231342377,
+    "tag_name": "v1.2.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.2.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/lima-1.2.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/lima-1.2.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/lima-1.2.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/lima-1.2.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/lima-1.2.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/lima-additional-guestagents-1.2.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/lima-additional-guestagents-1.2.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/lima-additional-guestagents-1.2.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.2.0/lima-additional-guestagents-1.2.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v1.1.1": {
+    "id": 220243820,
+    "tag_name": "v1.1.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.1.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/lima-1.1.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/lima-1.1.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/lima-1.1.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/lima-1.1.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/lima-1.1.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/lima-additional-guestagents-1.1.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/lima-additional-guestagents-1.1.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/lima-additional-guestagents-1.1.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.1/lima-additional-guestagents-1.1.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v1.1.0": {
+    "id": 219960889,
+    "tag_name": "v1.1.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.1.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/lima-1.1.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/lima-1.1.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/lima-1.1.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/lima-1.1.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/lima-1.1.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/lima-additional-guestagents-1.1.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/lima-additional-guestagents-1.1.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/lima-additional-guestagents-1.1.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0/lima-additional-guestagents-1.1.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v1.1.0-rc.1": {
+    "id": 219886514,
+    "tag_name": "v1.1.0-rc.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.1.0-rc.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/lima-1.1.0-rc.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/lima-1.1.0-rc.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/lima-1.1.0-rc.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/lima-1.1.0-rc.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/lima-1.1.0-rc.1-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/lima-additional-guestagents-1.1.0-rc.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/lima-additional-guestagents-1.1.0-rc.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/lima-additional-guestagents-1.1.0-rc.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.1/lima-additional-guestagents-1.1.0-rc.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v1.1.0-rc.0": {
+    "id": 218473556,
+    "tag_name": "v1.1.0-rc.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.1.0-rc.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/lima-1.1.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/lima-1.1.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/lima-1.1.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/lima-1.1.0-rc.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/lima-1.1.0-rc.0-go-mod-vendor.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/lima-additional-guestagents-1.1.0-rc.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/lima-additional-guestagents-1.1.0-rc.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/lima-additional-guestagents-1.1.0-rc.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-rc.0/lima-additional-guestagents-1.1.0-rc.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v1.1.0-beta.0": {
+    "id": 212976271,
+    "tag_name": "v1.1.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.1.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-beta.0/lima-1.1.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-beta.0/lima-1.1.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-beta.0/lima-1.1.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-beta.0/lima-1.1.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-beta.0/lima-1.1.0-beta.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.1.0-alpha.0": {
+    "id": 207616867,
+    "tag_name": "v1.1.0-alpha.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.1.0-alpha.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-alpha.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-alpha.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-alpha.0/lima-1.1.0-alpha.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-alpha.0/lima-1.1.0-alpha.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-alpha.0/lima-1.1.0-alpha.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-alpha.0/lima-1.1.0-alpha.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.1.0-alpha.0/lima-1.1.0-alpha.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.7": {
+    "id": 207616774,
+    "tag_name": "v1.0.7",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.7",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.7/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.7/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.7/lima-1.0.7-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.7/lima-1.0.7-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.7/lima-1.0.7-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.7/lima-1.0.7-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.7/lima-1.0.7-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.6": {
+    "id": 199989516,
+    "tag_name": "v1.0.6",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.6",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.6/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.6/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.6/lima-1.0.6-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.6/lima-1.0.6-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.6/lima-1.0.6-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.6/lima-1.0.6-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.6/lima-1.0.6-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.5": {
+    "id": 198996120,
+    "tag_name": "v1.0.5",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.5",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.5/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.5/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.5/lima-1.0.5-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.5/lima-1.0.5-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.5/lima-1.0.5-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.5/lima-1.0.5-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.5/lima-1.0.5-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.4": {
+    "id": 195969428,
+    "tag_name": "v1.0.4",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.4",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.4/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.4/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.4/lima-1.0.4-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.4/lima-1.0.4-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.4/lima-1.0.4-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.4/lima-1.0.4-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.4/lima-1.0.4-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.3": {
+    "id": 192483460,
+    "tag_name": "v1.0.3",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.3",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.3/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.3/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.3/lima-1.0.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.3/lima-1.0.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.3/lima-1.0.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.3/lima-1.0.3-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.3/lima-1.0.3-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.2": {
+    "id": 188635367,
+    "tag_name": "v1.0.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.2/lima-1.0.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.2/lima-1.0.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.2/lima-1.0.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.2/lima-1.0.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.2/lima-1.0.2-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.1": {
+    "id": 184280110,
+    "tag_name": "v1.0.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.1/lima-1.0.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.1/lima-1.0.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.1/lima-1.0.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.1/lima-1.0.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.1/lima-1.0.1-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.0": {
+    "id": 183837279,
+    "tag_name": "v1.0.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0/lima-1.0.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0/lima-1.0.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0/lima-1.0.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0/lima-1.0.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0/lima-1.0.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.0-beta.0": {
+    "id": 180903416,
+    "tag_name": "v1.0.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Darwin_macOS13-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Darwin_macOS13-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Darwin_macOS14-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Darwin_macOS14-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Darwin_macOS15-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Darwin_macOS15-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-beta.0/lima-1.0.0-beta.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v1.0.0-alpha.0": {
+    "id": 172701456,
+    "tag_name": "v1.0.0-alpha.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v1.0.0-alpha.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-alpha.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-alpha.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-alpha.0/lima-1.0.0-alpha.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-alpha.0/lima-1.0.0-alpha.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-alpha.0/lima-1.0.0-alpha.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-alpha.0/lima-1.0.0-alpha.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v1.0.0-alpha.0/lima-1.0.0-alpha.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.23.2": {
+    "id": 172500091,
+    "tag_name": "v0.23.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.23.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.23.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.2/lima-0.23.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.2/lima-0.23.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.2/lima-0.23.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.2/lima-0.23.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.2/lima-0.23.2-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.23.1": {
+    "id": 170764156,
+    "tag_name": "v0.23.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.23.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.23.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.1/lima-0.23.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.1/lima-0.23.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.1/lima-0.23.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.1/lima-0.23.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.1/lima-0.23.1-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.23.0": {
+    "id": 170763387,
+    "tag_name": "v0.23.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.23.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.23.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.0/lima-0.23.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.0/lima-0.23.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.0/lima-0.23.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.0/lima-0.23.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.23.0/lima-0.23.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.22.0": {
+    "id": 154512369,
+    "tag_name": "v0.22.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.22.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.22.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.22.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.22.0/lima-0.22.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.22.0/lima-0.22.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.22.0/lima-0.22.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.22.0/lima-0.22.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.22.0/lima-0.22.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.21.0": {
+    "id": 146885624,
+    "tag_name": "v0.21.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.21.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0/lima-0.21.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0/lima-0.21.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0/lima-0.21.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0/lima-0.21.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0/lima-0.21.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.21.0-beta.0": {
+    "id": 145980154,
+    "tag_name": "v0.21.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.21.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0-beta.0/lima-0.21.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0-beta.0/lima-0.21.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0-beta.0/lima-0.21.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0-beta.0/lima-0.21.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.21.0-beta.0/lima-0.21.0-beta.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.20.2": {
+    "id": 145969506,
+    "tag_name": "v0.20.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.20.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.20.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.2/lima-0.20.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.2/lima-0.20.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.2/lima-0.20.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.2/lima-0.20.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.2/lima-0.20.2-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.20.1": {
+    "id": 139417190,
+    "tag_name": "v0.20.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.20.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.20.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.1/lima-0.20.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.1/lima-0.20.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.1/lima-0.20.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.1/lima-0.20.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.1/lima-0.20.1-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.20.0": {
+    "id": 137687393,
+    "tag_name": "v0.20.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.20.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.20.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.0/lima-0.20.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.0/lima-0.20.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.0/lima-0.20.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.0/lima-0.20.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.20.0/lima-0.20.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.19.1": {
+    "id": 134335718,
+    "tag_name": "v0.19.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.19.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.19.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.1/lima-0.19.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.1/lima-0.19.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.1/lima-0.19.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.1/lima-0.19.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.1/lima-0.19.1-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.19.0": {
+    "id": 132226735,
+    "tag_name": "v0.19.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.19.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.19.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.0/lima-0.19.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.0/lima-0.19.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.0/lima-0.19.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.0/lima-0.19.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.19.0/lima-0.19.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.18.0": {
+    "id": 124938429,
+    "tag_name": "v0.18.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.18.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0/lima-0.18.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0/lima-0.18.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0/lima-0.18.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0/lima-0.18.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0/lima-0.18.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.18.0-beta.0": {
+    "id": 124190614,
+    "tag_name": "v0.18.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.18.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0-beta.0/lima-0.18.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0-beta.0/lima-0.18.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0-beta.0/lima-0.18.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0-beta.0/lima-0.18.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.18.0-beta.0/lima-0.18.0-beta.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.17.2": {
+    "id": 117094030,
+    "tag_name": "v0.17.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.17.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.17.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.2/lima-0.17.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.2/lima-0.17.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.2/lima-0.17.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.2/lima-0.17.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.2/lima-0.17.2-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.17.1": {
+    "id": 116833011,
+    "tag_name": "v0.17.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.17.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.17.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.1/lima-0.17.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.1/lima-0.17.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.1/lima-0.17.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.1/lima-0.17.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.1/lima-0.17.1-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.17.0": {
+    "id": 115052881,
+    "tag_name": "v0.17.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.17.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.17.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.0/lima-0.17.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.0/lima-0.17.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.0/lima-0.17.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.0/lima-0.17.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.17.0/lima-0.17.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.16.0": {
+    "id": 105306511,
+    "tag_name": "v0.16.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.16.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.16.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.16.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.16.0/lima-0.16.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.16.0/lima-0.16.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.16.0/lima-0.16.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.16.0/lima-0.16.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.16.0/lima-0.16.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.15.1": {
+    "id": 99633193,
+    "tag_name": "v0.15.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.15.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.15.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.1/lima-0.15.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.1/lima-0.15.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.1/lima-0.15.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.1/lima-0.15.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.1/lima-0.15.1-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.15.0": {
+    "id": 93924186,
+    "tag_name": "v0.15.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.15.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.15.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.0/lima-0.15.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.0/lima-0.15.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.0/lima-0.15.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.0/lima-0.15.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.15.0/lima-0.15.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.14.2": {
+    "id": 87085141,
+    "tag_name": "v0.14.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.14.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.14.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.2/lima-0.14.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.2/lima-0.14.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.2/lima-0.14.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.2/lima-0.14.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.2/lima-0.14.2-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.14.1": {
+    "id": 85984199,
+    "tag_name": "v0.14.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.14.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.14.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.1/lima-0.14.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.1/lima-0.14.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.1/lima-0.14.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.1/lima-0.14.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.1/lima-0.14.1-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.14.0": {
+    "id": 85744480,
+    "tag_name": "v0.14.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.14.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0/lima-0.14.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0/lima-0.14.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0/lima-0.14.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0/lima-0.14.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0/lima-0.14.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.14.0-beta.1": {
+    "id": 83981430,
+    "tag_name": "v0.14.0-beta.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.14.0-beta.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.1/lima-0.14.0-beta.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.1/lima-0.14.0-beta.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.1/lima-0.14.0-beta.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.1/lima-0.14.0-beta.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.1/lima-0.14.0-beta.1-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.14.0-beta.0": {
+    "id": 83210500,
+    "tag_name": "v0.14.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.14.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.0/lima-0.14.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.0/lima-0.14.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.0/lima-0.14.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.0/lima-0.14.0-beta.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.14.0-beta.0/lima-0.14.0-beta.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.13.0": {
+    "id": 80942887,
+    "tag_name": "v0.13.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.13.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.13.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.13.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.13.0/lima-0.13.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.13.0/lima-0.13.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.13.0/lima-0.13.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.13.0/lima-0.13.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.13.0/lima-0.13.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.12.0": {
+    "id": 76934637,
+    "tag_name": "v0.12.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.12.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.12.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.12.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.12.0/lima-0.12.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.12.0/lima-0.12.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.12.0/lima-0.12.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.12.0/lima-0.12.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.12.0/lima-0.12.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.11.3": {
+    "id": 73386712,
+    "tag_name": "v0.11.3",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.11.3",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.11.3/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.3/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.3/lima-0.11.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.3/lima-0.11.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.3/lima-0.11.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.3/lima-0.11.3-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.3/lima-0.11.3-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.11.2": {
+    "id": 72284330,
+    "tag_name": "v0.11.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.11.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.11.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.2/lima-0.11.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.2/lima-0.11.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.2/lima-0.11.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.2/lima-0.11.2-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.2/lima-0.11.2-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.11.1": {
+    "id": 69785604,
+    "tag_name": "v0.11.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.11.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.11.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.1/lima-0.11.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.1/lima-0.11.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.1/lima-0.11.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.1/lima-0.11.1-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.1/lima-0.11.1-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.11.0": {
+    "id": 67244969,
+    "tag_name": "v0.11.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.11.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.11.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.0/lima-0.11.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.0/lima-0.11.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.0/lima-0.11.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.0/lima-0.11.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.11.0/lima-0.11.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.10.0": {
+    "id": 65198538,
+    "tag_name": "v0.10.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.10.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.10.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.10.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.10.0/lima-0.10.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.10.0/lima-0.10.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.10.0/lima-0.10.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.10.0/lima-0.10.0-Linux-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.10.0/lima-0.10.0-go-mod-vendor.tar.gz"
+    ]
+  },
+  "v0.9.2": {
+    "id": 62839355,
+    "tag_name": "v0.9.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.9.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.9.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.2/lima-0.9.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.2/lima-0.9.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.2/lima-0.9.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.2/lima-0.9.2-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.9.1": {
+    "id": 61734620,
+    "tag_name": "v0.9.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.9.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.9.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.1/lima-0.9.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.1/lima-0.9.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.1/lima-0.9.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.1/lima-0.9.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.9.0": {
+    "id": 61573975,
+    "tag_name": "v0.9.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.9.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0/lima-0.9.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0/lima-0.9.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0/lima-0.9.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0/lima-0.9.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.9.0-beta.0": {
+    "id": 61483361,
+    "tag_name": "v0.9.0-beta.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.9.0-beta.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0-beta.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0-beta.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0-beta.0/lima-0.9.0-beta.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0-beta.0/lima-0.9.0-beta.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0-beta.0/lima-0.9.0-beta.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.9.0-beta.0/lima-0.9.0-beta.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.8.3": {
+    "id": 59874564,
+    "tag_name": "v0.8.3",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.8.3",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.8.3/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.3/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.3/lima-0.8.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.3/lima-0.8.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.3/lima-0.8.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.3/lima-0.8.3-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.8.2": {
+    "id": 58393453,
+    "tag_name": "v0.8.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.8.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.8.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.2/lima-0.8.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.2/lima-0.8.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.2/lima-0.8.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.2/lima-0.8.2-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.8.1": {
+    "id": 56986519,
+    "tag_name": "v0.8.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.8.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.8.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.1/lima-0.8.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.1/lima-0.8.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.1/lima-0.8.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.1/lima-0.8.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.8.0": {
+    "id": 55268411,
+    "tag_name": "v0.8.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.8.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.8.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.0/lima-0.8.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.0/lima-0.8.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.0/lima-0.8.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.8.0/lima-0.8.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.7.4": {
+    "id": 53835748,
+    "tag_name": "v0.7.4",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.7.4",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.7.4/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.4/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.4/lima-0.7.4-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.4/lima-0.7.4-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.4/lima-0.7.4-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.4/lima-0.7.4-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.7.3": {
+    "id": 52681975,
+    "tag_name": "v0.7.3",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.7.3",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.7.3/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.3/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.3/lima-0.7.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.3/lima-0.7.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.3/lima-0.7.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.3/lima-0.7.3-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.7.2": {
+    "id": 51841273,
+    "tag_name": "v0.7.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.7.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.7.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.2/lima-0.7.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.2/lima-0.7.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.2/lima-0.7.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.2/lima-0.7.2-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.7.1": {
+    "id": 51028798,
+    "tag_name": "v0.7.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.7.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.7.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.1/lima-0.7.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.1/lima-0.7.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.1/lima-0.7.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.7.1/lima-0.7.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.7.0": {
+    "id": 51019649,
+    "tag_name": "v0.7.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.7.0",
+    "assets": []
+  },
+  "v0.6.4": {
+    "id": 49653241,
+    "tag_name": "v0.6.4",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.6.4",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.6.4/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.4/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.4/lima-0.6.4-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.4/lima-0.6.4-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.4/lima-0.6.4-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.4/lima-0.6.4-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.6.3": {
+    "id": 49019270,
+    "tag_name": "v0.6.3",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.6.3",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.6.3/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.3/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.3/lima-0.6.3-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.3/lima-0.6.3-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.3/lima-0.6.3-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.3/lima-0.6.3-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.6.2": {
+    "id": 48994156,
+    "tag_name": "v0.6.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.6.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.6.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.2/lima-0.6.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.2/lima-0.6.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.2/lima-0.6.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.2/lima-0.6.2-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.6.1": {
+    "id": 48628317,
+    "tag_name": "v0.6.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.6.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.6.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.1/lima-0.6.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.1/lima-0.6.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.1/lima-0.6.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.1/lima-0.6.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.6.0": {
+    "id": 47340819,
+    "tag_name": "v0.6.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.6.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.6.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.0/lima-0.6.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.0/lima-0.6.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.0/lima-0.6.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.6.0/lima-0.6.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.5.0": {
+    "id": 45748757,
+    "tag_name": "v0.5.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.5.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.5.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.5.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.5.0/lima-0.5.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.5.0/lima-0.5.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.5.0/lima-0.5.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.5.0/lima-0.5.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.4.0": {
+    "id": 45009279,
+    "tag_name": "v0.4.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.4.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.4.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.4.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.4.0/lima-0.4.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.4.0/lima-0.4.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.4.0/lima-0.4.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.4.0/lima-0.4.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.3.0": {
+    "id": 44634765,
+    "tag_name": "v0.3.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.3.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.3.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.3.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.3.0/lima-0.3.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.3.0/lima-0.3.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.3.0/lima-0.3.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.3.0/lima-0.3.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.2.1": {
+    "id": 44469289,
+    "tag_name": "v0.2.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.2.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.2.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.1/lima-0.2.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.1/lima-0.2.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.1/lima-0.2.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.1/lima-0.2.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.2.0": {
+    "id": 44332902,
+    "tag_name": "v0.2.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.2.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.2.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.0/lima-0.2.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.0/lima-0.2.0-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.0/lima-0.2.0-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.2.0/lima-0.2.0-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.1.2": {
+    "id": 43331338,
+    "tag_name": "v0.1.2",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.1.2",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.1.2/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.2/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.2/lima-0.1.2-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.2/lima-0.1.2-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.2/lima-0.1.2-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.2/lima-0.1.2-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.1.1": {
+    "id": 43264985,
+    "tag_name": "v0.1.1",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.1.1",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.1.1/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.1/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.1/lima-0.1.1-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.1/lima-0.1.1-Darwin-x86_64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.1/lima-0.1.1-Linux-aarch64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.1/lima-0.1.1-Linux-x86_64.tar.gz"
+    ]
+  },
+  "v0.1.0": {
+    "id": 42943872,
+    "tag_name": "v0.1.0",
+    "html_url": "https://github.com/lima-vm/lima/releases/tag/v0.1.0",
+    "assets": [
+      "https://github.com/lima-vm/lima/releases/download/v0.1.0/SHA256SUMS",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.0/SHA256SUMS.asc",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.0/lima-0.1.0-Darwin-arm64.tar.gz",
+      "https://github.com/lima-vm/lima/releases/download/v0.1.0/lima-0.1.0-Darwin-x86_64.tar.gz"
+    ]
+  }
+}
