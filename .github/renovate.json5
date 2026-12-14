@@ -53,8 +53,6 @@
         "dev.Dockerfile",
         "hack/dockerfiles/license.Dockerfile",
         ".github/workflows/test.yml",
-        "src/docker/assets.ts",
-        "__tests__/docker/install.test.itg.ts",
         "__tests__/sigstore/sigstore.test.itg.ts"
       ],
       "matchStrings": [
