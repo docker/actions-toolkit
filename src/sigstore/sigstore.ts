@@ -132,7 +132,7 @@ export class Sigstore {
         }
       }
     } catch (err) {
-      throw new Error(`Signing BuildKit attestation manifests failed: ${(err as Error).message}`);
+      throw new Error(`Signing BuildKit attestation manifests failed: ${(err as Error).message}`, {cause: err});
     }
     return result;
   }
@@ -326,7 +326,7 @@ export class Sigstore {
         });
       }
     } catch (err) {
-      throw new Error(`Signing BuildKit provenance blobs failed: ${(err as Error).message}`);
+      throw new Error(`Signing BuildKit provenance blobs failed: ${(err as Error).message}`, {cause: err});
     }
     return result;
   }
@@ -349,7 +349,7 @@ export class Sigstore {
             '--certificate-oidc-issuer', 'https://token.actions.githubusercontent.com',
             '--certificate-identity-regexp', opts.certificateIdentityRegexp,
             '--type', opts.predicateType ?? COSIGN_PREDICATE_SLSA_PROVENANCE_V1
-          ]
+          ];
           if (opts.noTransparencyLog || !signedRes.tlogID) {
             // if there is no tlog entry, we skip tlog verification but still verify the signed timestamp
             cosignArgs.push('--use-signed-timestamps', '--insecure-ignore-tlog');
@@ -403,7 +403,7 @@ export class Sigstore {
         tlogID: tlogID
       };
     } catch (err) {
-      throw new Error(`Failed to verify artifact signature: ${err}`);
+      throw new Error(`Failed to verify artifact signature: ${err}`, {cause: err});
     }
   }
 

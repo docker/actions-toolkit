@@ -165,7 +165,7 @@ export class Install {
     const buildxStandaloneFound = await new Buildx({standalone: true}).isAvailable();
     const buildxPluginFound = await new Buildx({standalone: false}).isAvailable();
 
-    let buildStandalone = false;
+    let buildStandalone: boolean;
     if ((await this.buildx.isStandalone()) && buildxStandaloneFound) {
       core.debug(`Install.buildCommand: Buildx standalone found, build with it`);
       buildStandalone = true;

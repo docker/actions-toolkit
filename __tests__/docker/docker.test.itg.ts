@@ -53,7 +53,7 @@ maybe('pull', () => {
         }
       } catch (e) {
         if (err === undefined) {
-          throw new Error(`Expected no error, but got: ${e.message}`);
+          throw new Error(`Expected no error, but got: ${e.message}`, {cause: e});
         }
         // eslint-disable-next-line vitest/no-conditional-expect
         expect(e.message).toContain(err);

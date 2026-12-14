@@ -104,6 +104,7 @@ export class BuildSecrets {
     } catch (err) {
       // Messages and reasons can include secrets, even without a source excerpt.
       const location = err instanceof YAMLException && err.mark ? ` at line ${err.mark.line + 1}, column ${err.mark.column + 1}` : '';
+      // eslint-disable-next-line preserve-caught-error -- The cause can expose secret values.
       throw new Error(`Failed to parse build-secrets YAML${location}`);
     }
     if (!parsed) {
