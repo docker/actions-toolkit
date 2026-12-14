@@ -15,10 +15,11 @@
  */
 import fs from 'fs';
 import os from 'os';
-import gunzip from 'gunzip-maybe';
 import * as path from 'path';
-import {Readable} from 'stream';
+import {pipeline, Readable} from 'stream';
+import {buffer} from 'stream/consumers';
 import * as tar from 'tar-stream';
+import {createUnzip} from 'zlib';
 
 import {Archive, LoadArchiveOpts} from '../types/oci/oci.js';
 import {Index} from '../types/oci/index.js';
@@ -85,9 +86,9 @@ export class OCI {
     const images: Record<string, Image> = {};
     const blobs: Record<string, unknown> = {};
 
-    fs.createReadStream(opts.file)
-      .pipe(gunzip())
-      .pipe(tarex as unknown as NodeJS.WritableStream);
+    pipeline(OCI.decompress(fs.createReadStream(opts.file)), tarex as unknown as NodeJS.WritableStream, error => {
+      if (error) tarex.destroy(error);
+    });
 
     for await (const entry of tarex) {
       const header = entry.header;
@@ -99,7 +100,7 @@ export class OCI {
         } else if (filename === IMAGE_LAYOUT_FILE_V1) {
           rootLayout = await OCI.streamToJson<ImageLayout>(stream);
         } else if (filename.startsWith(path.join(IMAGE_BLOBS_DIR_V1, path.sep))) {
-          const blob = await OCI.extractBlob(stream);
+          const blob = (await buffer(OCI.decompress(stream))).toString('utf8');
           const digest = `${filename.split(path.sep)[1]}:${filename.split(path.sep)[filename.split(path.sep).length - 1]}`;
           if (OCI.isIndex(blob)) {
             indexes[digest] = <Index>JSON.parse(blob);
@@ -162,21 +163,35 @@ export class OCI {
     }
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  private static extractBlob(stream: Readable): Promise<any> {
-    return new Promise<unknown>((resolve, reject) => {
-      const chunks: Buffer[] = [];
-      const dstream = stream.pipe(gunzip());
-      dstream.on('data', chunk => {
-        chunks.push(chunk);
-      });
-      dstream.on('end', () => {
-        resolve(Buffer.concat(chunks).toString('utf8'));
-      });
-      dstream.on('error', async error => {
-        reject(error);
-      });
+  private static async *decompress(stream: Readable, depth = 0): AsyncGenerator<Buffer> {
+    // The gzip or zlib header can span multiple chunks.
+    let header = Buffer.alloc(0);
+    for await (const chunk of stream.iterator({destroyOnReturn: false})) {
+      header = header.length ? Buffer.concat([header, chunk]) : chunk;
+      if (header.length >= 3) {
+        break;
+      }
+    }
+    const gzip = header[0] === 0x1f && header[1] === 0x8b && header[2] === 0x08;
+    const deflate = header[0] === 0x78 && [0x01, 0x9c, 0xda].includes(header[1]);
+    if (!gzip && !deflate) {
+      yield header;
+      yield* stream;
+      return;
+    }
+    if (depth >= 3) {
+      stream.destroy();
+      throw new Error('Maximum recursion reached');
+    }
+    if (header.length < 3) {
+      throw new Error('Unexpected end of compressed data');
+    }
+    stream.unshift(header);
+    const unzip = createUnzip();
+    pipeline(stream, unzip, error => {
+      if (error) unzip.destroy(error);
     });
+    yield* OCI.decompress(unzip, depth + 1);
   }
 
   private static async streamToJson<T>(stream: Readable): Promise<T> {
