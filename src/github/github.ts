@@ -21,6 +21,8 @@ import * as httpm from '@actions/http-client';
 import {text as streamToText} from 'stream/consumers';
 import {jwtDecode, JwtPayload} from 'jwt-decode';
 
+import {retry} from '../retry.js';
+
 import {GitHubActionsRuntimeToken, GitHubActionsRuntimeTokenAC, GitHubContentOpts, GitHubRelease, GitHubRepo} from '../types/github/github.js';
 
 export interface GitHubOpts {
@@ -62,9 +64,8 @@ export class GitHub {
     const url = `https://raw.githubusercontent.com/${opts.owner}/${opts.repo}/${opts.ref}/${opts.path}`;
     const headers = token ? {Authorization: `token ${token}`} : undefined;
 
-    let lastError: Error | undefined;
-    for (let attempt = 0; attempt <= releasesRetryDelays.length; attempt++) {
-      try {
+    return retry(
+      async () => {
         const http: httpm.HttpClient = new httpm.HttpClient('docker-actions-toolkit');
         const httpResp: httpm.HttpClientResponse = await http.get(url, headers);
         const body = await streamToText(httpResp.message);
@@ -75,16 +76,14 @@ export class GitHub {
           throw error;
         }
         return <Record<string, GitHubRelease>>JSON.parse(body);
-      } catch (e) {
-        lastError = e instanceof Error ? e : new Error(`${e}`);
-        if (!GitHub.isRetryableReleaseError(lastError) || attempt === releasesRetryDelays.length) {
-          throw lastError;
-        }
-        core.info(`${lastError.message}. Retrying (${attempt + 1}/${releasesRetryDelays.length})...`);
-        await new Promise(resolve => setTimeout(resolve, releasesRetryDelays[attempt]));
+      },
+      {
+        maxAttempts: releasesRetryDelays.length + 1,
+        delay: attempt => releasesRetryDelays[attempt - 1],
+        shouldRetry: GitHub.isRetryableReleaseError,
+        onRetry: (error, attempt) => core.info(`${error.message}. Retrying (${attempt}/${releasesRetryDelays.length})...`)
       }
-    }
-    throw lastError || new Error(`Failed to get ${name} releases from ${url}`);
+    );
   }
 
   private static isRetryableReleaseError(error: Error): boolean {

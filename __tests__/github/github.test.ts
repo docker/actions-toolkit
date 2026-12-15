@@ -125,6 +125,20 @@ describe('releasesRaw', () => {
     expect(getSpy).toHaveBeenCalledTimes(2);
   });
 
+  it('waits one then three seconds before reporting the last release error', async () => {
+    vi.useFakeTimers();
+    const getSpy = (httpGetSpy = vi.spyOn(httpm.HttpClient.prototype, 'get').mockRejectedValue(new Error('socket hang up')));
+    const start = Date.now();
+    const releases = new GitHub().releasesRaw('Buildx', releaseOpts());
+    await vi.advanceTimersByTimeAsync(999);
+    expect(getSpy).toHaveBeenCalledTimes(1);
+    await vi.advanceTimersByTimeAsync(3000);
+    expect(getSpy).toHaveBeenCalledTimes(2);
+    await Promise.all([expect(releases).rejects.toThrow('socket hang up'), vi.runAllTimersAsync()]);
+    expect(getSpy).toHaveBeenCalledTimes(3);
+    expect(Date.now() - start).toBe(4000);
+  });
+
   it('does not retry non-retryable HTTP status codes', async () => {
     const getSpy = (httpGetSpy = vi.spyOn(httpm.HttpClient.prototype, 'get').mockResolvedValueOnce(httpResponse(404, 'not found')));
 
