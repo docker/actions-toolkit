@@ -14,11 +14,13 @@
  * limitations under the License.
  */
 
-import {describe, expect, it, test} from 'vitest';
+import {afterEach, describe, expect, it, test, vi} from 'vitest';
 import * as fs from 'fs';
 import * as path from 'path';
 import * as os from 'os';
 
+import {mockArch, mockPlatform} from './.helpers/os.js';
+import type {Platform} from '../src/types/oci/descriptor.js';
 import {Util} from '../src/util.js';
 import {Exec} from '../src/exec.js';
 
@@ -50,6 +52,29 @@ describe.skipIf(process.platform !== 'win32')('powershellCommand', () => {
     } finally {
       fs.rmSync(tmpDir, {recursive: true, force: true});
     }
+  });
+});
+
+describe('defaultPlatform', () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  test.each([
+    ['win32', 'x64', {architecture: 'amd64', os: 'windows'}],
+    ['win32', 'arm64', {architecture: 'arm64', os: 'windows'}],
+    ['darwin', 'x64', {architecture: 'amd64', os: 'darwin'}],
+    ['darwin', 'arm64', {architecture: 'arm64', os: 'darwin'}],
+    ['linux', 'ia32', {architecture: '386', os: 'linux'}],
+    ['linux', 'x64', {architecture: 'amd64', os: 'linux'}],
+    ['linux', 'arm64', {architecture: 'arm64', os: 'linux'}],
+    ['linux', 'ppc64', {architecture: 'ppc64le', os: 'linux'}],
+    ['linux', 's390x', {architecture: 's390x', os: 'linux'}]
+  ])('default platform for %s/%s', async (os: string, arch: string, expected: Platform) => {
+    mockPlatform(os as NodeJS.Platform);
+    mockArch(arch);
+    const res = Util.defaultPlatform();
+    expect(res).toEqual(expected);
   });
 });
 

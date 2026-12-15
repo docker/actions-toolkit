@@ -26,8 +26,8 @@ import {Cosign} from '../../src/cosign/cosign.js';
 import {Install as CosignInstall} from '../../src/cosign/install.js';
 import {Docker} from '../../src/docker/docker.js';
 import {Exec} from '../../src/exec.js';
-import {OCI} from '../../src/oci/oci.js';
 import {Sigstore} from '../../src/sigstore/sigstore.js';
+import {Util} from '../../src/util.js';
 
 const fixturesDir = path.join(__dirname, '..', '.fixtures');
 
@@ -174,7 +174,7 @@ maybe('verifyImageAttestations', () => {
   it('default platform', async () => {
     const verifyResults = await sigstore.verifyImageAttestations('moby/buildkit:master@sha256:84014da3581b2ff2c14cb4f60029cf9caa272b79e58f2e89c651ea6966d7a505', {
       certificateIdentityRegexp: `^https://github.com/docker/github-builder-experimental/.github/workflows/bake.yml.*$`,
-      platform: OCI.defaultPlatform()
+      platform: Util.defaultPlatform()
     });
     expect(Object.keys(verifyResults).length).toEqual(1);
     for (const [attestationRef, res] of Object.entries(verifyResults)) {
