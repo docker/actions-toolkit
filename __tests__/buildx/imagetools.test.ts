@@ -134,6 +134,21 @@ describe('inspectManifest', () => {
     expect(execSpy).toHaveBeenCalledTimes(2);
   });
 
+  it.each([
+    {retryOnManifestUnknown: false, attempts: 1, elapsed: 0},
+    {retryOnManifestUnknown: true, attempts: 3, elapsed: 300}
+  ])('stops after $attempts attempts when a manifest is missing', async ({retryOnManifestUnknown, attempts, elapsed}) => {
+    vi.useFakeTimers();
+    const start = Date.now();
+    const getCommand = vi.fn().mockResolvedValue({command: 'docker', args: ['buildx', 'imagetools', 'inspect']});
+    const buildx = {getCommand} as unknown as Buildx;
+    const execSpy = vi.spyOn(Exec, 'getExecOutput').mockResolvedValue({exitCode: 1, stdout: '', stderr: 'ERROR: manifest unknown'});
+    const result = new ImageTools({buildx}).inspectManifest({name: 'alpine', retryOnManifestUnknown, retryLimit: 3});
+    await Promise.all([expect(result).rejects.toThrow('ERROR: manifest unknown'), vi.runAllTimersAsync()]);
+    expect(execSpy).toHaveBeenCalledTimes(attempts);
+    expect(Date.now() - start).toBe(elapsed);
+  });
+
   it('does not retry non-manifest errors', async () => {
     const getCommand = vi.fn().mockResolvedValue({
       command: 'docker',
