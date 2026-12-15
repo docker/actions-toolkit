@@ -18,7 +18,6 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import {stripVTControlCharacters} from 'util';
-import retry from 'async-retry';
 import * as core from '@actions/core';
 import {ExecOptions, ExecOutput} from '@actions/exec';
 import * as io from '@actions/io';
@@ -26,9 +25,12 @@ import * as io from '@actions/io';
 import {Context} from '../context.js';
 import {Cache} from '../cache.js';
 import {Exec} from '../exec.js';
+import {retry} from '../retry.js';
 import {Util} from '../util.js';
 
 import {ConfigFile, ContextInfo} from '../types/docker/docker.js';
+
+class PullError extends Error {}
 
 export class Docker {
   static get configDir(): string {
@@ -234,28 +236,20 @@ export class Docker {
   }
 
   private static async pullWithRetry(image: string, args: string[]): Promise<void> {
-    const retries = 5;
+    const maxAttempts = 5;
     await retry(
-      async bail => {
-        const res = await Docker.getExecOutput([...args, 'pull', image], {
-          ignoreReturnCode: true
-        });
-        if (res.stderr.length > 0 && res.exitCode != 0) {
-          const err = Docker.getErrorMessage(res.stderr);
-          if (!Docker.isPullTransientError(err)) {
-            bail(new Error(err));
-            return;
-          }
-          throw new Error(err);
+      async () => {
+        const result = await Docker.getExecOutput([...args, 'pull', image], {ignoreReturnCode: true});
+        if (result.exitCode !== 0 && result.stderr) {
+          throw new PullError(Docker.getErrorMessage(result.stderr));
         }
       },
       {
-        retries: retries - 1,
-        minTimeout: 1000,
-        factor: 2,
-        onRetry: (err, i) => {
-          core.debug(`Docker pull failed, retrying (${i}/${retries})...\n${err}`);
-        }
+        maxAttempts,
+        delay: attempt => Math.round(1000 * 2 ** (attempt - 1) * (1 + Math.random())),
+        shouldRetry: error => !(error instanceof PullError) || Docker.isPullTransientError(error.message),
+        errorMode: 'mostFrequent',
+        onRetry: (error, attempt) => core.debug(`Docker pull failed, retrying (${attempt}/${maxAttempts})...\n${error}`)
       }
     );
   }
