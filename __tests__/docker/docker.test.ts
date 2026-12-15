@@ -277,6 +277,23 @@ describe('pull', () => {
     expect(execSpy).toHaveBeenCalledTimes(5);
   });
 
+  it('backs off with jitter and reports the most frequent failure after five attempts', async () => {
+    vi.useFakeTimers();
+    vi.spyOn(Math, 'random').mockReturnValue(0.5);
+    const execSpy = vi
+      .spyOn(Docker, 'getExecOutput')
+      .mockRejectedValueOnce(new Error('spawn failed'))
+      .mockResolvedValueOnce(execOutput(1, '', '503 Service Unavailable'))
+      .mockRejectedValueOnce(new Error('spawn failed'))
+      .mockResolvedValueOnce(execOutput(1, '', '503 Service Unavailable'))
+      .mockResolvedValue(execOutput(1, '', 'connection refused'));
+
+    const timer = vi.spyOn(globalThis, 'setTimeout');
+    await Promise.all([expect(Docker.pull('busybox')).rejects.toThrow('503 Service Unavailable'), vi.runAllTimersAsync()]);
+    expect(execSpy).toHaveBeenCalledTimes(5);
+    expect(timer.mock.calls.map(call => call[1])).toEqual([1500, 3000, 6000, 12000]);
+  });
+
   it('does not retry permanent pull errors', async () => {
     const execSpy = vi.spyOn(Docker, 'getExecOutput').mockResolvedValue(execOutput(1, '', 'Error response from daemon: pull access denied for doesnotexist'));
     await expect(Docker.pull('doesnotexist:foo')).rejects.toThrow('pull access denied for doesnotexist');
