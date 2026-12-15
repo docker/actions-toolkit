@@ -21,6 +21,15 @@ import {Platform} from '../oci/descriptor.js';
 
 export const SEARCH_URL = 'https://search.sigstore.dev';
 
+export class ManifestUnknownError extends Error {
+  constructor(
+    message: string,
+    readonly details: string
+  ) {
+    super(message);
+  }
+}
+
 export interface ParsedBundle {
   payload: SerializedBundle;
   certificate: string;
