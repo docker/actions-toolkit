@@ -28,9 +28,11 @@ import {Cosign} from '../cosign/cosign.js';
 import {Exec} from '../exec.js';
 import {GitHub} from '../github/github.js';
 import {ImageTools} from '../buildx/imagetools.js';
+import {retry} from '../retry.js';
 
 import {Subject} from '../types/intoto/intoto.js';
 import {
+  ManifestUnknownError,
   ParsedBundle,
   SEARCH_URL,
   SignAttestationManifestsOpts,
@@ -196,59 +198,41 @@ export class Sigstore {
       cosignArgs.push('--use-signed-timestamps', '--insecure-ignore-tlog');
     }
 
-    if (!opts.retryOnManifestUnknown) {
-      core.info(`[command]${this.cosign.binPath} ${[...cosignArgs, attestationRef].join(' ')}`);
-      const execRes = await Exec.getExecOutput(this.cosign.binPath, ['--verbose', ...cosignArgs, attestationRef], {
-        ignoreReturnCode: true,
-        silent: true,
-        env: Object.assign({}, process.env, {
-          COSIGN_EXPERIMENTAL: '1'
-        }) as {[key: string]: string}
-      });
-      if (execRes.exitCode !== 0) {
-        throw new Error(`Cosign verify command failed with: ${Cosign.getErrorMessage(execRes.stderr)}`);
-      }
-      const verifyResult = Cosign.parseCommandOutput(execRes.stderr.trim());
-      return {
-        cosignArgs: cosignArgs,
-        signatureManifestDigest: verifyResult.signatureManifestDigest!
-      };
-    }
-
-    const retries = opts.retryLimit ?? 15;
-    let lastError: Error | undefined;
+    const maxAttempts = opts.retryOnManifestUnknown ? (opts.retryLimit ?? 15) : 1;
     core.info(`[command]${this.cosign.binPath} ${[...cosignArgs, attestationRef].join(' ')}`);
-    for (let attempt = 0; attempt < retries; attempt++) {
-      const execRes = await Exec.getExecOutput(this.cosign.binPath, ['--verbose', ...cosignArgs, attestationRef], {
-        ignoreReturnCode: true,
-        silent: true,
-        env: Object.assign({}, process.env, {
-          COSIGN_EXPERIMENTAL: '1'
-        }) as {[key: string]: string}
-      });
-      const verifyResult = Cosign.parseCommandOutput(execRes.stderr.trim());
-      if (execRes.exitCode === 0) {
-        return {
-          cosignArgs: cosignArgs,
-          signatureManifestDigest: verifyResult.signatureManifestDigest!
-        };
-      } else {
-        if (verifyResult.errors && verifyResult.errors.length > 0) {
-          const errorMessages = verifyResult.errors.map(e => `- [${e.code}] ${e.message} : ${e.detail}`).join('\n');
-          lastError = new Error(`Cosign verify command failed with errors:\n${errorMessages}`);
-          if (verifyResult.errors.some(e => e.code === 'MANIFEST_UNKNOWN')) {
-            core.info(`Cosign verify command failed with MANIFEST_UNKNOWN, retrying attempt ${attempt + 1}/${retries}...\n${errorMessages}`);
-            await new Promise(res => setTimeout(res, Math.pow(2, attempt) * 100));
-          } else {
-            throw lastError;
-          }
-        } else {
+    return retry(
+      async () => {
+        const execRes = await Exec.getExecOutput(this.cosign.binPath, ['--verbose', ...cosignArgs, attestationRef], {
+          ignoreReturnCode: true,
+          silent: true,
+          env: Object.assign({}, process.env, {
+            COSIGN_EXPERIMENTAL: '1'
+          }) as {[key: string]: string}
+        });
+        const verifyResult = Cosign.parseCommandOutput(execRes.stderr.trim());
+        if (execRes.exitCode === 0) {
+          return {
+            cosignArgs,
+            signatureManifestDigest: verifyResult.signatureManifestDigest!
+          };
+        }
+        if (!opts.retryOnManifestUnknown || !verifyResult.errors?.length) {
           throw new Error(`Cosign verify command failed with: ${Cosign.getErrorMessage(execRes.stderr)}`);
         }
+        const details = verifyResult.errors.map(e => `- [${e.code}] ${e.message} : ${e.detail}`).join('\n');
+        const message = `Cosign verify command failed with errors:\n${details}`;
+        if (verifyResult.errors.some(e => e.code === 'MANIFEST_UNKNOWN')) {
+          throw new ManifestUnknownError(message, details);
+        }
+        throw new Error(message);
+      },
+      {
+        maxAttempts,
+        delay: attempt => 100 * 2 ** (attempt - 1),
+        shouldRetry: error => error instanceof ManifestUnknownError,
+        onRetry: (error, attempt) => core.info(`Cosign verify command failed with MANIFEST_UNKNOWN, retrying attempt ${attempt}/${maxAttempts}...\n${(error as ManifestUnknownError).details}`)
       }
-    }
-
-    throw lastError;
+    );
   }
 
   public async signProvenanceBlobs(opts: SignProvenanceBlobsOpts): Promise<Record<string, SignProvenanceBlobsResult>> {

@@ -20,6 +20,7 @@ import * as core from '@actions/core';
 import {Buildx} from './buildx.js';
 import {Context} from '../context.js';
 import {Exec} from '../exec.js';
+import {retry} from '../retry.js';
 
 import {AttestationInspectOpts, CreateOpts, CreateResponse, CreateResult, InspectOpts, Manifest as ImageToolsManifest} from '../types/buildx/imagetools.js';
 import {Image} from '../types/oci/config.js';
@@ -213,26 +214,13 @@ export class ImageTools {
 
   private async inspect<T>(opts: InspectOpts, format: string, parser: (parsedOutput: unknown) => T): Promise<T> {
     const cmd = await this.getInspectCommand([opts.name, '--format', format]);
-    if (!opts.retryOnManifestUnknown) {
-      return await this.execInspect(cmd.command, cmd.args, parser);
-    }
-
-    const retries = opts.retryLimit ?? 15;
-    let lastError: Error | undefined;
-    for (let attempt = 0; attempt < retries; attempt++) {
-      try {
-        return await this.execInspect(cmd.command, cmd.args, parser);
-      } catch (err) {
-        lastError = err as Error;
-        if (!ImageTools.isManifestUnknownError(lastError.message) || attempt === retries - 1) {
-          throw lastError;
-        }
-        core.info(`buildx imagetools inspect command failed with manifest not found, retrying attempt ${attempt + 1}/${retries}...\n${lastError.message}`);
-        await new Promise(res => setTimeout(res, Math.pow(2, attempt) * 100));
-      }
-    }
-
-    throw lastError ?? new Error(`ImageTools inspect command failed for ${opts.name}`);
+    const maxAttempts = opts.retryOnManifestUnknown ? (opts.retryLimit ?? 15) : 1;
+    return retry(() => this.execInspect(cmd.command, cmd.args, parser), {
+      maxAttempts,
+      delay: attempt => 100 * 2 ** (attempt - 1),
+      shouldRetry: error => ImageTools.isManifestUnknownError(error.message),
+      onRetry: (error, attempt) => core.info(`buildx imagetools inspect command failed with manifest not found, retrying attempt ${attempt}/${maxAttempts}...\n${error.message}`)
+    });
   }
 
   private async execInspect<T>(command: string, args: Array<string>, parser: (parsedOutput: unknown) => T): Promise<T> {
