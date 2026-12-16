@@ -21,6 +21,12 @@ jobs:
     permissions:
       contents: read
       id-token: write # required for OIDC
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - '@docker/actions-toolkit'
+          - '@docker/github-builder-runtime'
     steps:
       -
         name: Checkout
@@ -55,10 +61,11 @@ jobs:
             await exec.exec('yarn', ['install']);
             await exec.exec('yarn', ['run', 'build']);
       -
-        name: Publish
+        name: Publish ${{ matrix.package }}
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         env:
           INPUT_GITHUB-REF: ${{ github.ref }}
+          INPUT_PACKAGE: ${{ matrix.package }}
         with:
           script: |
             const fs = require('fs');
@@ -67,14 +74,17 @@ jobs:
 
             const ref = core.getInput('github-ref');
             if (!ref.startsWith('refs/tags/v')) {
-              throw new Error(`Unsupported ref for publish: ${ref}`);
+              return core.setFailed(`Unsupported ref for publish: ${ref}`);
             }
             const packageVersion = ref.substring('refs/tags/v'.length);
 
-            const runtimeDir = fs.mkdtempSync(path.join(os.tmpdir(), 'github-builder-runtime-'));
-            const opts = {cwd: runtimeDir};
-
-            await core.group('Prepare @docker/github-builder-runtime', async () => {
+            const packageName = core.getInput('package');
+            const opts = {};
+            if (packageName === '@docker/actions-toolkit') {
+              await exec.exec('npm', ['version', '--no-git-tag-version', packageVersion]);
+            } else if (packageName === '@docker/github-builder-runtime') {
+              const runtimeDir = fs.mkdtempSync(path.join(os.tmpdir(), 'github-builder-runtime-'));
+              opts.cwd = runtimeDir;
               fs.copyFileSync('package.json', path.join(runtimeDir, 'package.json'));
               fs.copyFileSync('LICENSE', path.join(runtimeDir, 'LICENSE'));
               fs.cpSync('lib', path.join(runtimeDir, 'lib'), {recursive: true});
@@ -89,7 +99,7 @@ jobs:
                   ''
                 ].join('\n')
               );
-              await exec.exec('npm', ['pkg', 'set', 'name=@docker/github-builder-runtime'], opts);
+              await exec.exec('npm', ['pkg', 'set', `name=${packageName}`], opts);
               await exec.exec('npm', ['pkg', 'set', 'description=Runtime package for Docker GitHub Builder workflows'], opts);
               await exec.exec('npm', ['pkg', 'set', `version=${packageVersion}`], opts);
               await exec.exec('npm', ['pkg', 'set', 'files[1]=npm-shrinkwrap.json'], opts);
@@ -99,13 +109,8 @@ jobs:
               await exec.exec('npm', ['pkg', 'delete', 'devDependencies'], opts);
               await exec.exec('npm', ['install', '--package-lock-only', '--min-release-age=2', '--allow-git=none', '--allow-remote=none', '--ignore-scripts', '--audit=false', '--fund=false'], opts);
               await exec.exec('npm', ['shrinkwrap'], opts);
-            });
+            } else {
+              return core.setFailed(`Unsupported package: ${packageName}`);
+            }
 
-            await core.group('Publish @docker/actions-toolkit', async () => {
-              await exec.exec('npm', ['version', '--no-git-tag-version', packageVersion]);
-              await exec.exec('npm', ['publish', '--provenance', '--access', 'public']);
-            });
-
-            await core.group('Publish @docker/github-builder-runtime', async () => {
-              await exec.exec('npm', ['publish', '--provenance', '--access', 'public'], opts);
-            });
+            await exec.exec('npm', ['publish', '--provenance', '--access', 'public'], opts);
