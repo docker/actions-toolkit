@@ -38,7 +38,7 @@ const maybeIdToken = runTest && process.env.ACTIONS_ID_TOKEN_REQUEST_URL ? descr
 
 const imageName = 'ghcr.io/docker/actions-toolkit-test';
 // renovate: datasource=github-releases depName=sigstore/cosign
-const currentCosignVersion = 'v3.1.6';
+const currentCosignVersion = 'v3.1.7';
 const signingCosignVersions = ['v3.0.2', 'v3.0.6', currentCosignVersion] as const;
 const signingCases = signingCosignVersions.flatMap(cosignVersion => {
   const cases = [{cosignVersion, rekorV2: false, noTransparencyLog: false}];
