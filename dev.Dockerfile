@@ -26,7 +26,7 @@ ARG UNDOCK_VERSION=0.15.0
 # renovate: datasource=github-releases depName=regclient/regclient
 ARG REGCTL_VERSION=v0.12.0
 # renovate: datasource=github-releases depName=sigstore/cosign
-ARG COSIGN_VERSION=v3.1.6
+ARG COSIGN_VERSION=v3.1.7
 
 FROM node:${NODE_VERSION}-alpine AS base
 RUN apk add --no-cache cpio findutils git
