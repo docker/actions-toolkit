@@ -24,7 +24,7 @@ ARG COMPOSE_VERSION=5.8.1
 # renovate: datasource=github-releases depName=crazy-max/undock
 ARG UNDOCK_VERSION=0.15.0
 # renovate: datasource=github-releases depName=regclient/regclient
-ARG REGCTL_VERSION=v0.12.0
+ARG REGCTL_VERSION=v0.12.1
 # renovate: datasource=github-releases depName=sigstore/cosign
 ARG COSIGN_VERSION=v3.1.7
 
